@@ -1,4 +1,24 @@
 (function () {
+  // Theme: dark by default, light saved in localStorage
+  var root = document.documentElement;
+  var toggle = document.getElementById('theme-toggle');
+  var label = document.getElementById('theme-label');
+  var meta = document.querySelector('meta[name="theme-color"]');
+  var syncTheme = function () {
+    var light = root.getAttribute('data-theme') === 'light';
+    if (label) label.textContent = light ? 'Tối' : 'Sáng';
+    if (meta) meta.setAttribute('content', light ? '#faf9f5' : '#1a1918');
+  };
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      var light = root.getAttribute('data-theme') !== 'light';
+      if (light) root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
+      try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+      syncTheme();
+    });
+  }
+  syncTheme();
+
   // Category filter + search on the home page
   var list = document.getElementById('post-list');
   if (list) {
@@ -42,7 +62,7 @@
       if (s) { e.preventDefault(); s.focus(); }
       return;
     }
-    var link = document.querySelector('.nav a[data-key="' + k + '"]');
+    var link = document.querySelector('.nav [data-key="' + k + '"]');
     if (link) link.click();
   });
 

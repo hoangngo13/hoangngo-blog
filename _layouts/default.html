@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#1a1918">
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
@@ -22,6 +23,7 @@
         <a href="{{ '/' | relative_url }}" data-key="h"><kbd>H</kbd>Trang chủ</a>
         <a href="{{ '/about/' | relative_url }}" data-key="a"><kbd>A</kbd>Giới thiệu</a>
         <a href="{{ site.source_site }}" target="_blank" rel="noopener" data-key="o"><kbd>O</kbd>Bản gốc ↗</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" data-key="t" aria-label="Đổi giao diện sáng/tối"><kbd>T</kbd><span id="theme-label">Sáng</span></button>
       </nav>
     </div>
   </header>
