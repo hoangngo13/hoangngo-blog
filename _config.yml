@@ -1,0 +1,29 @@
+title: "hoangngo blog"
+tagline: "Ghi chép tiếng Việt về các bài viết kỹ thuật trên claude.dev: đọc lại và làm theo."
+description: "Blog cá nhân tóm tắt và diễn giải tiếng Việt các bài viết từ claude.dev, kèm checklist thực hành."
+url: "https://hoangngo13.github.io"
+baseurl: "/hoangngo-blog"
+lang: vi
+timezone: Asia/Ho_Chi_Minh
+source_site: "https://claude.dev/"
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+permalink: /blog/:title/
+categories_list:
+  - { key: agents, label: "Agents" }
+  - { key: engineering, label: "Engineering" }
+  - { key: playbooks, label: "Playbooks" }
+  - { key: skills, label: "Skills" }
+  - { key: tutorials, label: "Tutorials" }
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

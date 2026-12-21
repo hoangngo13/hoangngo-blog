@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Trang chủ">
+        <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>
+        <span>hoangngo<span class="dim">.blog</span></span>
+      </a>
+      <nav class="nav">
+        <a href="{{ '/' | relative_url }}" data-key="h"><kbd>H</kbd>Trang chủ</a>
+        <a href="{{ '/about/' | relative_url }}" data-key="a"><kbd>A</kbd>Giới thiệu</a>
+        <a href="{{ site.source_site }}" target="_blank" rel="noopener" data-key="o"><kbd>O</kbd>Bản gốc ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Nội dung tóm tắt và diễn giải từ <a href="{{ site.source_site }}" target="_blank" rel="noopener">claude.dev</a>. Bản quyền bài gốc thuộc Anthropic và các tác giả. Đây là blog cá nhân để học, không phải bản dịch chính thức.</p>
+      <p class="dim">© {{ site.time | date: "%Y" }} hoangngo · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+    </div>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

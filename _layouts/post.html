@@ -1,0 +1,49 @@
+---
+layout: default
+---
+{% assign cat = site.categories_list | where: "key", page.category | first %}
+{% assign words = content | strip_html | number_of_words %}
+{% assign minutes = words | divided_by: 220 | plus: 1 %}
+<article class="post">
+  <header class="post-head">
+    <p class="label">{{ cat.label | default: page.category }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="deck">{{ page.summary }}</p>{% endif %}
+    <dl class="meta">
+      <div><dt>Tác giả</dt><dd>{{ page.author }}</dd></div>
+      <div><dt>Chuyên mục</dt><dd>{{ cat.label | default: page.category }}</dd></div>
+      <div><dt>Ngày đăng gốc</dt><dd>{{ page.date | date: "%d/%m/%Y" }}</dd></div>
+      <div><dt>Thời gian đọc</dt><dd>{{ minutes }} phút <span class="dim">(gốc {{ page.original_read_time }})</span></dd></div>
+    </dl>
+  </header>
+
+  <aside class="source-box">
+    <span class="label">Nguồn</span>
+    <p>Bài gốc: <a href="{{ page.source_url }}" target="_blank" rel="noopener"><strong>{{ page.original_title }}</strong></a> trên claude.dev, tác giả {{ page.author }}. Đây là bản tóm tắt và diễn giải tiếng Việt để tự học, kèm checklist thực hành. Số liệu, lệnh và cấu hình nên được đối chiếu lại với bài gốc trước khi áp dụng.</p>
+  </aside>
+
+  <nav class="toc" id="toc" aria-label="Mục lục">
+    <span class="label">Mục lục</span>
+    <ul></ul>
+  </nav>
+
+  <div class="prose" id="prose">
+    {{ content }}
+  </div>
+
+  <aside class="source-box end">
+    <span class="label">Đọc bài gốc</span>
+    <p><a href="{{ page.source_url }}" target="_blank" rel="noopener">{{ page.source_url }}</a></p>
+  </aside>
+
+  {% assign related = site.posts | where: "category", page.category %}
+  <section class="related">
+    <h2 class="label">Bài liên quan</h2>
+    <ul class="post-list compact">
+      {% assign n = 0 %}
+      {% for p in related %}{% if p.url != page.url and n < 4 %}{% assign n = n | plus: 1 %}
+      <li><a href="{{ p.url | relative_url }}"><time>{{ p.date | date: "%d/%m/%Y" }}</time><span class="t">{{ p.title }}</span></a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </section>
+</article>

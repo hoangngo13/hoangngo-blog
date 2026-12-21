@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="hero">
+  <h1>hoangngo<span class="dim">.blog</span></h1>
+  <p class="tagline">{{ site.tagline }}</p>
+</section>
+
+<div class="filters" role="toolbar" aria-label="Lọc theo chuyên mục">
+  <button class="chip active" data-cat="all">Tất cả</button>
+  {% for c in site.categories_list %}<button class="chip" data-cat="{{ c.key }}">{{ c.label }}</button>{% endfor %}
+  <label class="search"><kbd>S</kbd><input id="search" type="search" placeholder="Tìm bài viết…" aria-label="Tìm bài viết"></label>
+</div>
+
+<ul class="post-list" id="post-list">
+  {% for post in site.posts %}
+  {% assign cat = site.categories_list | where: "key", post.category | first %}
+  <li data-cat="{{ post.category }}" data-text="{{ post.title | downcase | escape }} {{ post.original_title | downcase | escape }} {{ post.summary | downcase | escape }}">
+    <a href="{{ post.url | relative_url }}">
+      <time>{{ post.date | date: "%d/%m/%Y" }}</time>
+      <span class="t">{% if forloop.first %}<span class="badge">Mới nhất</span>{% endif %}{{ post.title }}<small>{{ post.original_title }}</small></span>
+      <span class="c">{{ cat.label }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+<p class="empty" id="empty" hidden>Không có bài nào khớp.</p>
