@@ -12,7 +12,7 @@
   --accent-ink: #e8906f;
   --code-bg: #111110;
   --code-ink: #ece9e0;
-  --mono: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+  --mono: ui-monospace, "JetBrains Mono", "SF Mono", Menlo, Consolas, "Noto Sans Mono", "DejaVu Sans Mono", "Ubuntu Mono", monospace;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 :root[data-theme="light"] {
@@ -119,6 +119,7 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
 .related .post-list { margin-top: 12px; }
 
 /* sổ tay claude */
+.hero.sotay h1 { font-family: var(--sans); letter-spacing: -.035em; }
 .nav a.active { color: var(--accent-ink); }
 .post-head .label a { text-decoration: none; color: var(--accent-ink); }
 .post-list.notes .t small { font-family: var(--sans); font-size: 14px; line-height: 1.5; }
