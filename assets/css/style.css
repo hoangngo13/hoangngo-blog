@@ -118,13 +118,28 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
 .related { margin: 56px 0; }
 .related .post-list { margin-top: 12px; }
 
+/* sổ tay claude */
+.nav a.active { color: var(--accent-ink); }
+.post-head .label a { text-decoration: none; color: var(--accent-ink); }
+.post-list.notes .t small { font-family: var(--sans); font-size: 14px; line-height: 1.5; }
+.note-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 56px 0 16px; padding-top: 20px; border-top: 1px solid var(--line); }
+.note-nav a { display: block; text-decoration: none; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; }
+.note-nav a:hover { background: var(--bg-2); color: var(--ink); }
+.note-nav .next { text-align: right; grid-column: 2; }
+.note-nav .t { display: block; font-weight: 600; margin-top: 4px; line-height: 1.4; }
+.back { font: 14px var(--mono); margin: 24px 0 56px; }
+.back a { text-decoration: none; color: var(--ink-2); }
+
 /* footer */
 .site-footer { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 14px; color: var(--ink-2); }
 .site-footer p { margin: 0 0 6px; }
 
 @media (max-width: 680px) {
   body { font-size: 16px; }
-  .nav { gap: 12px; font-size: 11px; }
+  .nav { gap: 6px 12px; font-size: 11px; flex-wrap: wrap; justify-content: flex-end; }
+  .header-inner { height: auto; min-height: 60px; padding-top: 8px; padding-bottom: 8px; }
+  .note-nav { grid-template-columns: 1fr; }
+  .note-nav .next { grid-column: 1; text-align: left; }
   .nav kbd { display: none; }
   .post-list li a { grid-template-columns: 1fr; gap: 4px; }
   .post-list .c { display: none; }

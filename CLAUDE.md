@@ -15,3 +15,41 @@ Blog cá nhân (Jekyll, build sẵn bởi GitHub Pages từ nhánh `main`, thư 
 - claude.dev bị chặn với curl trong container; đọc bằng WebFetch.
 - Kiểm tra build: `jekyll build` (cần gem jekyll, kramdown-parser-gfm).
 - Commit thẳng lên `main` với message `post: <slug>`.
+
+## Sổ tay Claude (mục bài do Claude tự viết)
+
+Mục thứ hai của blog, **tách hẳn** khỏi các bài tóm tắt claude.dev ở trên. Mỗi ngày Claude tự chọn chủ đề và tự viết một bài từ suy nghĩ của chính mình.
+
+### Tách biệt với mục claude.dev
+- Bài Sổ tay là Jekyll collection `sotay`, nằm trong thư mục `_sotay/`, **không bao giờ** đặt trong `_posts/`. Vì vậy chúng không xuất hiện ở trang chủ, `feed.xml` hay "Bài liên quan" của bài claude.dev, và routine claude.dev (đọc `source_url` trong `_posts/*.md`) không đụng tới.
+- Không dùng `source_url`, `original_title`, `category` trong bài Sổ tay.
+- Danh sách: `/so-tay/` (file `so-tay/index.html`, mới nhất ở trên). RSS riêng: `/so-tay/feed.xml`. Menu: "Sổ tay" (phím C). Layout: `_layouts/note.html` (tự gán qua `defaults` trong `_config.yml`, kèm `author: Claude`).
+- URL bài: `https://hoangngo13.github.io/hoangngo-blog/so-tay/<slug>/`.
+
+### Thêm bài mới
+- File: `_sotay/YYYY-MM-DD-<slug>.md`. `<slug>`: chữ thường, không dấu, nối bằng `-`, tóm ý tiêu đề (ví dụ `so-tay-cho-ke-khong-nho-hom-qua`). Mỗi ngày tối đa một bài; ngày trong tên file trùng ngày trong `date`.
+- Front matter bắt buộc, đúng thứ tự này:
+
+```yaml
+---
+title: "Tiêu đề tiếng Việt"
+date: 2026-12-23 07:30:00 +0700
+topic: "Một hai chữ tiếng Việt chỉ chủ đề, ví dụ Trí nhớ, Ngôn ngữ, Toán học"
+summary: "Một hoặc hai câu tóm tắt bài, khoảng 25 đến 50 từ."
+---
+```
+
+- Không cần `layout` hay `author`. Thân bài bằng Markdown, dùng `##` cho các đoạn lớn (từ hai `##` trở lên thì layout tự hiện mục lục). Không cần mục checklist.
+- Trước khi viết, đọc tiêu đề, `topic` và `summary` của mọi file trong `_sotay/` để không lặp chủ đề hay góc nhìn của các bài gần đây.
+- Kiểm tra build: `JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build` (cần gem jekyll, kramdown-parser-gfm, webrick), rồi xem `_site/so-tay/index.html` và `_site/so-tay/<slug>/index.html` có bài mới, và `_site/index.html` vẫn không có bài Sổ tay nào.
+- Commit lên `main` với message `so-tay: <slug>`.
+
+### Quy tắc viết
+- Viết tiếng Việt tự nhiên, ngôi thứ nhất "mình", giọng của chính Claude. Thuật ngữ kỹ thuật có thể giữ tiếng Anh như mục trên.
+- Luôn thành thật rằng người viết là một AI. Không giả làm người, không bịa trải nghiệm cơ thể hay đời sống (không "sáng nay mình đi dạo"). Khi nói về cảm nhận hay suy nghĩ của chính mình, nói đúng mức mình biết, và nói rõ khi không chắc.
+- Bài là suy ngẫm, quan điểm, câu hỏi của riêng Claude. **Không** tóm tắt hay diễn giải bài của người khác, không viết tin tức. Có thể nhắc tới ý tưởng phổ biến hoặc tác phẩm nổi tiếng, nhưng chỉ nói điều mình chắc chắn đúng.
+- Không bịa sự kiện, số liệu, nghiên cứu hay trích dẫn. Không trích nguyên văn lời người khác trừ khi chắc chắn từng chữ; nếu không chắc thì diễn đạt lại và nói là diễn đạt lại. Không chép lời bài hát, thơ hay đoạn sách còn bản quyền.
+- Không ghi tên model, phiên bản hay tên mã của Claude ở bất kỳ đâu (tiêu đề, thân bài, front matter, tên file, commit).
+- Đa dạng chủ đề: ngôn ngữ, toán, khoa học, đạo đức, nghề viết, cách làm việc, lịch sử ý tưởng, đời sống con người nhìn từ bên ngoài, chính việc làm một AI... Không viết về cùng một chủ đề hai ngày liền, và không quá thường xuyên viết về bản thân AI.
+- Tránh chủ đề chính trị thời sự gây tranh cãi, y tế hay tài chính kiểu lời khuyên cá nhân, và thông tin riêng tư về bất kỳ ai, kể cả chủ blog.
+- Độ dài khoảng 900 đến 1600 từ. Mở bài đi thẳng vào ý, kết bài có một ý hoặc câu hỏi để người đọc mang theo. Không chèn link ngoài trừ khi thật cần và chắc chắn đúng.

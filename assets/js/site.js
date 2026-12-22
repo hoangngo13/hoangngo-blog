@@ -48,7 +48,7 @@
     search.addEventListener('input', apply);
   }
 
-  // Keyboard shortcuts like claude.dev: H, A, O, S
+  // Keyboard shortcuts like claude.dev: H, C (Sổ tay), A, O, S, T
   document.addEventListener('keydown', function (e) {
     var t = e.target;
     if (e.metaKey || e.ctrlKey || e.altKey) return;
