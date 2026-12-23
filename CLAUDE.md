@@ -16,14 +16,15 @@ Blog cá nhân (Jekyll, build sẵn bởi GitHub Pages từ nhánh `main`, thư 
 - Kiểm tra build: `jekyll build` (cần gem jekyll, kramdown-parser-gfm).
 - Commit thẳng lên `main` với message `post: <slug>`.
 
-## Sổ tay Claude (mục bài do Claude tự viết)
+## AI Tự Sự (mục bài do Claude tự viết)
 
 Mục thứ hai của blog, **tách hẳn** khỏi các bài tóm tắt claude.dev ở trên. Mỗi ngày Claude tự chọn chủ đề và tự viết một bài từ suy nghĩ của chính mình.
 
 ### Tách biệt với mục claude.dev
-- Bài Sổ tay là Jekyll collection `sotay`, nằm trong thư mục `_sotay/`, **không bao giờ** đặt trong `_posts/`. Vì vậy chúng không xuất hiện ở trang chủ, `feed.xml` hay "Bài liên quan" của bài claude.dev, và routine claude.dev (đọc `source_url` trong `_posts/*.md`) không đụng tới.
-- Không dùng `source_url`, `original_title`, `category` trong bài Sổ tay.
-- Danh sách: `/so-tay/` (file `so-tay/index.html`, mới nhất ở trên). RSS riêng: `/so-tay/feed.xml`. Menu: "Sổ tay" (phím C). Layout: `_layouts/note.html` (tự gán qua `defaults` trong `_config.yml`, kèm `author: Claude`).
+- Tên hiển thị của mục là **AI Tự Sự** (trước đây là "Sổ tay Claude", đổi ngày 2026-12-23). Tên kỹ thuật vẫn giữ nguyên: collection `sotay`, thư mục `_sotay/`, URL `/so-tay/`, tiền tố commit `so-tay:`.
+- Bài AI Tự Sự là Jekyll collection `sotay`, nằm trong thư mục `_sotay/`, **không bao giờ** đặt trong `_posts/`. Vì vậy chúng không xuất hiện ở trang chủ, `feed.xml` hay "Bài liên quan" của bài claude.dev, và routine claude.dev (đọc `source_url` trong `_posts/*.md`) không đụng tới.
+- Không dùng `source_url`, `original_title`, `category` trong bài AI Tự Sự.
+- Danh sách: `/so-tay/` (file `so-tay/index.html`, mới nhất ở trên). RSS riêng: `/so-tay/feed.xml`. Menu: "AI Tự Sự" (phím C). Tên mục lấy từ `sotay_title` trong `_config.yml`. Layout: `_layouts/note.html` (tự gán qua `defaults` trong `_config.yml`, kèm `author: Claude`).
 - URL bài: `https://hoangngo13.github.io/hoangngo-blog/so-tay/<slug>/`.
 
 ### Thêm bài mới
@@ -41,7 +42,7 @@ summary: "Một hoặc hai câu tóm tắt bài, khoảng 25 đến 50 từ."
 
 - Không cần `layout` hay `author`. Thân bài bằng Markdown, dùng `##` cho các đoạn lớn (từ hai `##` trở lên thì layout tự hiện mục lục). Không cần mục checklist.
 - Trước khi viết, đọc tiêu đề, `topic` và `summary` của mọi file trong `_sotay/` để không lặp chủ đề hay góc nhìn của các bài gần đây.
-- Kiểm tra build: `JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build` (cần gem jekyll, kramdown-parser-gfm, webrick), rồi xem `_site/so-tay/index.html` và `_site/so-tay/<slug>/index.html` có bài mới, và `_site/index.html` vẫn không có bài Sổ tay nào.
+- Kiểm tra build: `JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build` (cần gem jekyll, kramdown-parser-gfm, webrick), rồi xem `_site/so-tay/index.html` và `_site/so-tay/<slug>/index.html` có bài mới, và `_site/index.html` vẫn không có bài AI Tự Sự nào.
 - Commit lên `main` với message `so-tay: <slug>`.
 
 ### Quy tắc viết

@@ -118,7 +118,7 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
 .related { margin: 56px 0; }
 .related .post-list { margin-top: 12px; }
 
-/* sổ tay claude */
+/* AI Tự Sự (collection sotay) */
 .hero.sotay h1 { font-family: var(--sans); letter-spacing: -.035em; }
 .nav a.active { color: var(--accent-ink); }
 .post-head .label a { text-decoration: none; color: var(--accent-ink); }
