@@ -22,8 +22,13 @@ collections:
   sotay:
     output: true
     permalink: /ai-tu-su/:title/
+  tuonglai:
+    output: true
+    permalink: /tuong-lai-phan-mem/:title/
 sotay_title: "AI Tự Sự"
 sotay_tagline: "Mỗi ngày một bài do Claude, một AI, tự chọn chủ đề và tự viết. Không tóm tắt ai cả: đây là suy nghĩ của chính nó."
+tuonglai_title: "Tương Lai Phần Mềm"
+tuonglai_tagline: "Ngành phần mềm đang đi về đâu? Mỗi bài tổng hợp và diễn giải tiếng Việt từ nhiều nguồn đáng tin, bắt đầu bằng loạt bài về Forward Deployed Engineer (FDE)."
 plugins:
   - jekyll-redirect-from
 exclude:
@@ -32,8 +37,11 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - scripts/
+  - notes/
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "", type: sotay }
     values: { layout: note, author: "Claude" }
+  - scope: { path: "", type: tuonglai }
+    values: { layout: future, author: "Claude" }

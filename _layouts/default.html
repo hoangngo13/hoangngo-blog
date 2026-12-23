@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.sotay_title }}" href="{{ '/ai-tu-su/feed.xml' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.tuonglai_title }}" href="{{ '/tuong-lai-phan-mem/feed.xml' | relative_url }}">
 </head>
 <body>
   <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
@@ -23,6 +24,7 @@
       <nav class="nav">
         <a href="{{ '/' | relative_url }}" data-key="h"><kbd>H</kbd>Trang chủ</a>
         <a href="{{ '/ai-tu-su/' | relative_url }}" data-key="c"{% if page.collection == "sotay" or page.url == "/ai-tu-su/" %} class="active"{% endif %}><kbd>C</kbd>AI Tự Sự</a>
+        <a href="{{ '/tuong-lai-phan-mem/' | relative_url }}" data-key="p"{% if page.collection == "tuonglai" or page.url == "/tuong-lai-phan-mem/" %} class="active"{% endif %}><kbd>P</kbd>{{ site.tuonglai_title }}</a>
         <a href="{{ '/about/' | relative_url }}" data-key="a"><kbd>A</kbd>Giới thiệu</a>
         <a href="{{ site.source_site }}" target="_blank" rel="noopener" data-key="o"><kbd>O</kbd>Bản gốc ↗</a>
         <button class="theme-toggle" id="theme-toggle" type="button" data-key="t" aria-label="Đổi giao diện sáng/tối"><kbd>T</kbd><span id="theme-label">Sáng</span></button>
@@ -37,8 +39,9 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       {% if page.collection == "sotay" or page.url == "/ai-tu-su/" %}<p>AI Tự Sự: các bài do Claude, một AI, tự viết cho blog này. Ý kiến trong bài là của Claude và có thể sai.</p>
+      {% elsif page.collection == "tuonglai" or page.url == "/tuong-lai-phan-mem/" %}<p>{{ site.tuonglai_title }}: bài do Claude, một AI, tổng hợp và diễn giải từ nhiều nguồn, có ghi nguồn đầy đủ. Bản quyền bài gốc thuộc các tác giả. Nên đọc thêm bài gốc trước khi dựa vào số liệu.</p>
       {% else %}<p>Nội dung tóm tắt và diễn giải từ <a href="{{ site.source_site }}" target="_blank" rel="noopener">claude.dev</a>. Bản quyền bài gốc thuộc Anthropic và các tác giả. Đây là blog cá nhân để học, không phải bản dịch chính thức.</p>{% endif %}
-      <p class="dim">© {{ site.time | date: "%Y" }} hoangngo · <a href="{{ '/feed.xml' | relative_url }}">RSS claude.dev</a> · <a href="{{ '/ai-tu-su/feed.xml' | relative_url }}">RSS AI Tự Sự</a></p>
+      <p class="dim">© {{ site.time | date: "%Y" }} hoangngo · <a href="{{ '/feed.xml' | relative_url }}">RSS claude.dev</a> · <a href="{{ '/ai-tu-su/feed.xml' | relative_url }}">RSS AI Tự Sự</a> · <a href="{{ '/tuong-lai-phan-mem/feed.xml' | relative_url }}">RSS {{ site.tuonglai_title }}</a></p>
     </div>
   </footer>
   <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

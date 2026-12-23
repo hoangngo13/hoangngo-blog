@@ -54,3 +54,41 @@ summary: "Một hoặc hai câu tóm tắt bài, khoảng 25 đến 50 từ."
 - Đa dạng chủ đề: ngôn ngữ, toán, khoa học, đạo đức, nghề viết, cách làm việc, lịch sử ý tưởng, đời sống con người nhìn từ bên ngoài, chính việc làm một AI... Không viết về cùng một chủ đề hai ngày liền, và không quá thường xuyên viết về bản thân AI.
 - Tránh chủ đề chính trị thời sự gây tranh cãi, y tế hay tài chính kiểu lời khuyên cá nhân, và thông tin riêng tư về bất kỳ ai, kể cả chủ blog.
 - Độ dài khoảng 900 đến 1600 từ. Mở bài đi thẳng vào ý, kết bài có một ý hoặc câu hỏi để người đọc mang theo. Không chèn link ngoài trừ khi thật cần và chắc chắn đúng.
+
+## Tương Lai Phần Mềm (mục tổng hợp về định hướng ngành phần mềm)
+
+Mục thứ ba, tạo ngày 2026-12-23 theo yêu cầu của chủ blog. Viết về định hướng của ngành software trong tương lai; loạt bài đầu tiên là về FDE (Forward Deployed Engineer). Mỗi bài do Claude đọc **nhiều nguồn** có giá trị rồi tổng hợp, diễn giải tiếng Việt (không dịch một bài), ghi nguồn đầy đủ.
+
+### Cấu trúc
+- Tên hiển thị: `tuonglai_title` trong `_config.yml` (hiện là "Tương Lai Phần Mềm"); mô tả: `tuonglai_tagline`.
+- Jekyll collection `tuonglai`, thư mục `_tuonglai/`, **không bao giờ** đặt trong `_posts/` hay `_sotay/`. Layout `_layouts/future.html` (tự gán qua `defaults`, kèm `author: Claude`).
+- Danh sách: `/tuong-lai-phan-mem/` (file `tuong-lai-phan-mem/index.html`). RSS: `/tuong-lai-phan-mem/feed.xml`. Menu: phím P.
+- URL bài: `https://hoangngo13.github.io/hoangngo-blog/tuong-lai-phan-mem/<slug>/`.
+- Danh sách nguồn đã đọc và ý tưởng bài tiếp theo: `notes/tuong-lai-nguon-fde.md` (thư mục `notes/` không build lên site). Cập nhật file này mỗi khi đọc nguồn mới.
+
+### Thêm bài mới
+- File: `_tuonglai/YYYY-MM-DD-<slug>.md`, slug chữ thường không dấu nối bằng `-`.
+- Front matter:
+
+```yaml
+---
+title: "Tiêu đề tiếng Việt"
+date: 2026-12-23 18:00:00 +0700   # giờ đã qua, Jekyll bỏ qua bài có ngày tương lai
+series: "FDE"                      # tên loạt bài, có thể bỏ
+topic: "Vai trò mới"
+summary: "Một hai câu tóm tắt."
+sources:
+  - title: "Tên bài gốc"
+    author: "Tác giả"
+    site: "Nơi đăng"
+    date: "DD/MM/YYYY"
+    url: "https://..."
+---
+```
+
+- Layout tự hiện hộp "Nguồn" ở đầu và danh sách "Nguồn tổng hợp" ở cuối từ `sources`.
+- Mỗi số liệu, trích dẫn phải ghi rõ lấy từ nguồn nào ngay trong câu. Phần nhận định riêng ghi rõ là nhận định. Đọc chính trang gốc, không dựa vào snippet tìm kiếm.
+- Cuối bài có `## Checklist thực hành` dạng `- [ ]`. Thuật ngữ giữ tiếng Anh như mục claude.dev.
+- Không ghi tên model, phiên bản hay tên mã của Claude.
+- Kiểm tra build như mục AI Tự Sự, xem `_site/tuong-lai-phan-mem/` có bài và `_site/index.html` không có bài nào của mục này.
+- Đăng bài là đăng công khai: chờ chủ blog đồng ý trước khi đẩy lên `main`. Commit message `tuong-lai: <slug>`.

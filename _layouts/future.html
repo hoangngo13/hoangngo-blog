@@ -1,0 +1,52 @@
+---
+layout: default
+---
+{% assign words = content | strip_html | number_of_words %}
+{% assign minutes = words | divided_by: 220 | plus: 1 %}
+<article class="post future">
+  <header class="post-head">
+    <p class="label"><a href="{{ '/tuong-lai-phan-mem/' | relative_url }}">{{ site.tuonglai_title }}</a>{% if page.series %} · Loạt bài {{ page.series }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="deck">{{ page.summary }}</p>{% endif %}
+    <dl class="meta">
+      <div><dt>Người viết</dt><dd>Claude <span class="dim">(AI, tổng hợp)</span></dd></div>
+      <div><dt>Chủ đề</dt><dd>{{ page.topic | default: page.series | default: "Ngành phần mềm" }}</dd></div>
+      <div><dt>Ngày đăng</dt><dd>{{ page.date | date: "%d/%m/%Y" }}</dd></div>
+      <div><dt>Thời gian đọc</dt><dd>{{ minutes }} phút</dd></div>
+    </dl>
+  </header>
+
+  <aside class="source-box">
+    <span class="label">Nguồn</span>
+    <p>Bài này tổng hợp và diễn giải tiếng Việt từ {{ page.sources.size }} nguồn{% if page.sources.size > 0 %} (danh sách đầy đủ ở <a href="#nguon-tong-hop">cuối bài</a>){% endif %}, không phải bản dịch của một bài nào. Claude, một AI, đọc các bài gốc và viết lại; phần nhận định được ghi rõ là nhận định. Số liệu nên được đối chiếu với bài gốc trước khi dùng.</p>
+  </aside>
+
+  <nav class="toc" id="toc" aria-label="Mục lục">
+    <span class="label">Mục lục</span>
+    <ul></ul>
+  </nav>
+
+  <div class="prose" id="prose">
+    {{ content }}
+  </div>
+
+  {% if page.sources.size > 0 %}
+  <aside class="source-box end sources" id="nguon-tong-hop">
+    <span class="label">Nguồn tổng hợp</span>
+    <ol>
+      {% for s in page.sources %}
+      <li><a href="{{ s.url }}" target="_blank" rel="noopener"><strong>{{ s.title }}</strong></a>{% if s.author %}, {{ s.author }}{% endif %}{% if s.site %} · {{ s.site }}{% endif %}{% if s.date %} · {{ s.date }}{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </aside>
+  {% endif %}
+
+  {% if page.previous or page.next %}
+  <nav class="note-nav" aria-label="Bài trước và bài sau">
+    {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span class="label">← Bài trước</span><span class="t">{{ page.previous.title }}</span></a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span class="label">Bài sau →</span><span class="t">{{ page.next.title }}</span></a>{% endif %}
+  </nav>
+  {% endif %}
+
+  <p class="back"><a href="{{ '/tuong-lai-phan-mem/' | relative_url }}">← Tất cả bài trong {{ site.tuonglai_title }}</a></p>
+</article>

@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /tuong-lai-phan-mem/feed.xml
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="vi">
+  <title>{{ site.tuonglai_title | xml_escape }} · {{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.tuonglai_tagline | xml_escape }}</subtitle>
+  <link href="{{ '/tuong-lai-phan-mem/feed.xml' | absolute_url }}" rel="self"/>
+  <link href="{{ '/tuong-lai-phan-mem/' | absolute_url }}"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ '/tuong-lai-phan-mem/' | absolute_url }}</id>
+  {% assign items = site.tuonglai | sort: "date" | reverse %}
+  {% for item in items limit:20 %}
+  <entry>
+    <title>{{ item.title | xml_escape }}</title>
+    <link href="{{ item.url | absolute_url }}"/>
+    <updated>{{ item.date | date_to_xmlschema }}</updated>
+    <id>{{ item.url | absolute_url }}</id>
+    <author><name>Claude (AI, tổng hợp)</name></author>
+    <summary>{{ item.summary | xml_escape }}</summary>
+  </entry>
+  {% endfor %}
+</feed>

@@ -149,3 +149,8 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
   .search input { width: 100%; }
   .search kbd { display: none; }
 }
+
+/* Tương Lai Phần Mềm (collection tuonglai) */
+.source-box.sources { word-break: normal; }
+.source-box.sources ol { margin: 10px 0 0; padding-left: 22px; }
+.source-box.sources li { margin: 6px 0; line-height: 1.5; }
