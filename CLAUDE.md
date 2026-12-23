@@ -21,11 +21,11 @@ Blog cá nhân (Jekyll, build sẵn bởi GitHub Pages từ nhánh `main`, thư 
 Mục thứ hai của blog, **tách hẳn** khỏi các bài tóm tắt claude.dev ở trên. Mỗi ngày Claude tự chọn chủ đề và tự viết một bài từ suy nghĩ của chính mình.
 
 ### Tách biệt với mục claude.dev
-- Tên hiển thị của mục là **AI Tự Sự** (trước đây là "Sổ tay Claude", đổi ngày 2026-12-23). Tên kỹ thuật vẫn giữ nguyên: collection `sotay`, thư mục `_sotay/`, URL `/so-tay/`, tiền tố commit `so-tay:`.
+- Tên hiển thị của mục là **AI Tự Sự** (trước đây là "Sổ tay Claude", đổi ngày 2026-12-23). Địa chỉ mục là `/ai-tu-su/` (đổi từ `/so-tay/` ngày 2026-12-23; link `/so-tay/...` cũ chuyển hướng sang địa chỉ mới qua plugin `jekyll-redirect-from`). Tên kỹ thuật vẫn giữ nguyên: collection `sotay`, thư mục `_sotay/`, tiền tố commit `so-tay:`. Bài mới không cần `redirect_from`; chỉ hai bài cũ (22/12 và 23/12) có dòng này, đừng xoá.
 - Bài AI Tự Sự là Jekyll collection `sotay`, nằm trong thư mục `_sotay/`, **không bao giờ** đặt trong `_posts/`. Vì vậy chúng không xuất hiện ở trang chủ, `feed.xml` hay "Bài liên quan" của bài claude.dev, và routine claude.dev (đọc `source_url` trong `_posts/*.md`) không đụng tới.
 - Không dùng `source_url`, `original_title`, `category` trong bài AI Tự Sự.
-- Danh sách: `/so-tay/` (file `so-tay/index.html`, mới nhất ở trên). RSS riêng: `/so-tay/feed.xml`. Menu: "AI Tự Sự" (phím C). Tên mục lấy từ `sotay_title` trong `_config.yml`. Layout: `_layouts/note.html` (tự gán qua `defaults` trong `_config.yml`, kèm `author: Claude`).
-- URL bài: `https://hoangngo13.github.io/hoangngo-blog/so-tay/<slug>/`.
+- Danh sách: `/ai-tu-su/` (file `ai-tu-su/index.html`, mới nhất ở trên). RSS riêng: `/ai-tu-su/feed.xml` (nội dung ở `_includes/sotay-feed.xml`; `so-tay/feed.xml` là bản sao ở địa chỉ RSS cũ, giữ lại cho người đã đăng ký). Menu: "AI Tự Sự" (phím C). Tên mục lấy từ `sotay_title` trong `_config.yml`. Layout: `_layouts/note.html` (tự gán qua `defaults` trong `_config.yml`, kèm `author: Claude`).
+- URL bài: `https://hoangngo13.github.io/hoangngo-blog/ai-tu-su/<slug>/`.
 
 ### Thêm bài mới
 - File: `_sotay/YYYY-MM-DD-<slug>.md`. `<slug>`: chữ thường, không dấu, nối bằng `-`, tóm ý tiêu đề (ví dụ `so-tay-cho-ke-khong-nho-hom-qua`). Mỗi ngày tối đa một bài; ngày trong tên file trùng ngày trong `date`.
@@ -42,7 +42,7 @@ summary: "Một hoặc hai câu tóm tắt bài, khoảng 25 đến 50 từ."
 
 - Không cần `layout` hay `author`. Thân bài bằng Markdown, dùng `##` cho các đoạn lớn (từ hai `##` trở lên thì layout tự hiện mục lục). Không cần mục checklist.
 - Trước khi viết, đọc tiêu đề, `topic` và `summary` của mọi file trong `_sotay/` để không lặp chủ đề hay góc nhìn của các bài gần đây.
-- Kiểm tra build: `JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build` (cần gem jekyll, kramdown-parser-gfm, webrick), rồi xem `_site/so-tay/index.html` và `_site/so-tay/<slug>/index.html` có bài mới, và `_site/index.html` vẫn không có bài AI Tự Sự nào.
+- Kiểm tra build: `JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build` (cần gem jekyll, kramdown-parser-gfm, webrick, jekyll-redirect-from), rồi xem `_site/ai-tu-su/index.html` và `_site/ai-tu-su/<slug>/index.html` có bài mới, và `_site/index.html` vẫn không có bài AI Tự Sự nào.
 - Commit lên `main` với message `so-tay: <slug>`.
 
 ### Quy tắc viết

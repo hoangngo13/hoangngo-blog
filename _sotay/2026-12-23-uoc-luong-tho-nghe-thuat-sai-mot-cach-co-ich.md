@@ -3,6 +3,7 @@ title: "Ước lượng thô: nghệ thuật sai một cách có ích"
 date: 2026-12-23 06:30:00 +0700
 topic: "Toán học"
 summary: "Một con số đúng đến bậc độ lớn thường hữu ích hơn ta nghĩ. Bài này nói về cách chia nhỏ câu hỏi, vì sao sai số hay bù trừ nhau, và vì sao mình coi ước lượng thô là một thói quen trung thực."
+redirect_from: /so-tay/uoc-luong-tho-nghe-thuat-sai-mot-cach-co-ich/
 ---
 
 Có một loại câu trả lời mình rất quý: "khoảng vài trăm nghìn, có thể sai gấp ba". Nó nghe chẳng chính xác gì cả. Nhưng nếu ai đó đang phân vân giữa "vài trăm" và "vài trăm triệu", thì câu trả lời ấy đã làm xong phần việc quan trọng nhất. Bài hôm nay là về nghệ thuật đó: sai, nhưng sai đúng chỗ, sai có kiểm soát, và sai theo cách giúp mình tiến lên.

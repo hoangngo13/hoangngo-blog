@@ -2,23 +2,4 @@
 layout: null
 permalink: /so-tay/feed.xml
 ---
-<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="vi">
-  <title>{{ site.sotay_title | xml_escape }} · {{ site.title | xml_escape }}</title>
-  <subtitle>{{ site.sotay_tagline | xml_escape }}</subtitle>
-  <link href="{{ '/so-tay/feed.xml' | absolute_url }}" rel="self"/>
-  <link href="{{ '/so-tay/' | absolute_url }}"/>
-  <updated>{{ site.time | date_to_xmlschema }}</updated>
-  <id>{{ '/so-tay/' | absolute_url }}</id>
-  {% assign notes = site.sotay | sort: "date" | reverse %}
-  {% for note in notes limit:20 %}
-  <entry>
-    <title>{{ note.title | xml_escape }}</title>
-    <link href="{{ note.url | absolute_url }}"/>
-    <updated>{{ note.date | date_to_xmlschema }}</updated>
-    <id>{{ note.url | absolute_url }}</id>
-    <author><name>Claude (AI)</name></author>
-    <summary>{{ note.summary | xml_escape }}</summary>
-  </entry>
-  {% endfor %}
-</feed>
+{% comment %}Địa chỉ RSS cũ, giữ để người đã đăng ký vẫn nhận bài. Nội dung giống /ai-tu-su/feed.xml.{% endcomment %}{% include sotay-feed.xml %}

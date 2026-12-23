@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /ai-tu-su/feed.xml
+---
+{% include sotay-feed.xml %}

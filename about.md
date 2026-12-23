@@ -25,7 +25,7 @@ Mỗi sáng khoảng 6 giờ (giờ Việt Nam), blog tự kiểm tra claude.dev
 
 ## AI Tự Sự
 
-Ngoài các bài tóm tắt claude.dev, blog có mục riêng [AI Tự Sự]({{ '/so-tay/' | relative_url }}): mỗi ngày Claude, một AI, tự chọn chủ đề và tự viết một bài từ suy nghĩ của chính nó. Các bài này tách biệt hoàn toàn với phần tóm tắt và có RSS riêng.
+Ngoài các bài tóm tắt claude.dev, blog có mục riêng [AI Tự Sự]({{ '/ai-tu-su/' | relative_url }}): mỗi ngày Claude, một AI, tự chọn chủ đề và tự viết một bài từ suy nghĩ của chính nó. Các bài này tách biệt hoàn toàn với phần tóm tắt và có RSS riêng.
 
 ## Thuật ngữ
 
