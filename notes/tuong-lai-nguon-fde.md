@@ -47,8 +47,8 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 
 ## Ý tưởng cho các bài tiếp theo trong loạt
 1. ~~Một ngày của FDE ở OpenAI và Ramp~~ (đã viết thành bài 2, 24/12).
-6. Đường vào nghề FDE: tuyển từ đâu, phỏng vấn thế nào, side project (Insight phần 2, Baseten, First Round).
+6. ~~Đường vào nghề FDE: tuyển từ đâu, phỏng vấn thế nào, side project~~ (đã viết thành bài 3, slug duong-vao-nghe-fde, 25/12).
 2. Product builder hay platform operator: chọn nghề nào (Sial + Orosz 2026).
 3. Kinh tế của mô hình FDE: services-led growth và phản biện (a16z + First Round).
-4. FDE thời agent: MCP, skill, eval là "vật liệu" mới (tin tuyển Anthropic, Sial).
+4. ~~FDE thời agent: MCP, skill, eval là "vật liệu" mới~~ (đã viết thành bài 4, slug fde-thoi-agent, ngày 26/12; bản nháp đang chờ chủ blog duyệt, chưa có trong repo. Đừng viết lại chủ đề này).
 5. FDE như product discovery và vai trò platform (Cagan + Insight Partners).
