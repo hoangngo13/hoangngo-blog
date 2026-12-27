@@ -52,6 +52,44 @@ Bắt đầu bằng cách yêu cầu một workflow, hoặc dùng từ khoá **"
 | Tournament | Các agent thi đấu, judge so cặp chọn người thắng |
 | Loop until done | Lặp tới khi đạt điều kiện dừng, không cố định số vòng |
 
+<figure>
+<svg class="viz" viewBox="0 0 360 330" role="img" aria-label="Một task được chia cho ba subagent chạy song song, mỗi output có một verifier kiểm tra riêng, rồi tất cả được tổng hợp tại một điểm chặn">
+  <rect class="box" x="110" y="10" width="140" height="50" rx="8"/>
+  <text class="b m" x="180" y="40">Chia task</text>
+  <path class="line" d="M180 60 V94" marker-end="url(#mui-ten)"/>
+  <path class="line" d="M180 76 H62 V94" marker-end="url(#mui-ten)"/>
+  <path class="line" d="M180 76 H298 V94" marker-end="url(#mui-ten)"/>
+  <rect class="box" x="10" y="96" width="104" height="54" rx="8"/>
+  <text class="b m" x="62" y="119">Subagent</text>
+  <text class="m" x="62" y="138">phần 1</text>
+  <rect class="box" x="128" y="96" width="104" height="54" rx="8"/>
+  <text class="b m" x="180" y="119">Subagent</text>
+  <text class="m" x="180" y="138">phần 2</text>
+  <rect class="box" x="246" y="96" width="104" height="54" rx="8"/>
+  <text class="b m" x="298" y="119">Subagent</text>
+  <text class="m" x="298" y="138">phần 3</text>
+  <path class="line" d="M62 150 V182" marker-end="url(#mui-ten)"/>
+  <path class="line" d="M180 150 V182" marker-end="url(#mui-ten)"/>
+  <path class="line" d="M298 150 V182" marker-end="url(#mui-ten)"/>
+  <rect class="hl" x="10" y="184" width="104" height="54" rx="8"/>
+  <text class="b m" x="62" y="207">Verifier</text>
+  <text class="m" x="62" y="226">theo rubric</text>
+  <rect class="hl" x="128" y="184" width="104" height="54" rx="8"/>
+  <text class="b m" x="180" y="207">Verifier</text>
+  <text class="m" x="180" y="226">theo rubric</text>
+  <rect class="hl" x="246" y="184" width="104" height="54" rx="8"/>
+  <text class="b m" x="298" y="207">Verifier</text>
+  <text class="m" x="298" y="226">theo rubric</text>
+  <path class="line" d="M62 238 V254 H180"/>
+  <path class="line" d="M298 238 V254 H180"/>
+  <path class="line" d="M180 238 V268" marker-end="url(#mui-ten)"/>
+  <rect class="box" x="90" y="270" width="180" height="50" rx="8"/>
+  <text class="b m" x="180" y="291">Tổng hợp</text>
+  <text class="m" x="180" y="309">chờ đủ mọi phần</text>
+</svg>
+<figcaption>Hình 1. Ghép hai pattern: fan-out-and-synthesize để chạy song song, adversarial verification để không agent nào tự chấm bài mình. Tự vẽ theo mô tả trong bài gốc của Thariq Shihipar và Sid Bidasaria.</figcaption>
+</figure>
+
 ## Use case
 
 - **Migration và refactor:** Bun được viết lại từ Zig sang Rust bằng workflow. Mỗi bản sửa một subagent trong worktree, rồi review đối kháng và merge.
@@ -67,6 +105,20 @@ Bắt đầu bằng cách yêu cầu một workflow, hoặc dùng từ khoá **"
 ## Khi nào không nên dùng
 
 Phần lớn coding thường ngày không cần một hội đồng 5 reviewer. Song song hoá và chuyên môn hoá phải đáng với chi phí điều phối.
+
+- **Task của bạn trông thế nào?**
+  - Nhỏ, thường ngày: **không cần workflow**
+  - Nhiều item độc lập: **fan-out-and-synthesize**
+  - Nhiều loại task lẫn nhau: **classify-and-act**
+  - Output quan trọng, không thể để agent tự chấm: **adversarial verification**
+  - Cần ý tưởng hoặc phương án
+    - Lấy một danh sách đã lọc: **generate-and-filter**
+    - Chọn ra cái hay nhất: **tournament**
+  - Không biết trước cần mấy vòng: **loop until done**
+{: .tree}
+
+Hình 2. Chọn pattern theo hình dạng của task. Nhận định của người viết, dựa trên bảng pattern và các use case ở trên.
+{: .caption}
 
 ## Mẹo
 
