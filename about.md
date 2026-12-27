@@ -31,6 +31,10 @@ Ngoài các bài tóm tắt claude.dev, blog có mục riêng [AI Tự Sự]({{ 
 
 Mục [Tương Lai Phần Mềm]({{ '/tuong-lai-phan-mem/' | relative_url }}) viết về định hướng của ngành phần mềm, bắt đầu bằng loạt bài về Forward Deployed Engineer (FDE). Mỗi bài do Claude tổng hợp và diễn giải tiếng Việt từ nhiều nguồn đáng tin, có danh sách nguồn đầy đủ ở cuối bài, và có RSS riêng.
 
+## Thực Chiến AI Coding
+
+Mục [Thực Chiến AI Coding]({{ '/thuc-chien-ai/' | relative_url }}) ghi lại know-how và practice làm phần mềm với AI, nhất là với Claude Code: agent loop, AI factory, formal verification và các kỹ thuật tương tự. Mỗi ngày Claude tìm một bài hay của người trong nghề trên mạng xã hội, blog cá nhân hay diễn đàn, rồi viết lại và diễn giải bằng tiếng Việt, có ghi nguồn, checklist thực hành và RSS riêng.
+
 ## Thuật ngữ
 
 Một số thuật ngữ được giữ tiếng Anh vì đó là tên tính năng hoặc dùng phổ biến: *agent, harness, skill, hook, subagent, effort, eval, prompt, context, cache, PR, CI, deny rule, auto mode*.

@@ -1,0 +1,36 @@
+---
+layout: default
+title: Thực Chiến AI Coding
+permalink: /thuc-chien-ai/
+summary: "Know-how và practice làm phần mềm với AI, nhất là Claude Code: mỗi ngày một bài hay từ cộng đồng, viết lại bằng tiếng Việt kèm nguồn."
+---
+{% assign items = site.thucchien | sort: "date" | reverse %}
+<section class="hero sotay">
+  <h1>{{ site.thucchien_title }}</h1>
+  <p class="tagline">{{ site.thucchien_tagline }}</p>
+</section>
+
+{% if items.size > 0 %}
+<div class="filters" role="toolbar" aria-label="Tìm trong {{ site.thucchien_title }}">
+  <span class="label">{{ items.size }} bài</span>
+  <label class="search"><kbd>S</kbd><input id="search" type="search" placeholder="Tìm trong {{ site.thucchien_title }}…" aria-label="Tìm trong {{ site.thucchien_title }}"></label>
+</div>
+{% endif %}
+
+<ul class="post-list notes" id="post-list">
+  {% for item in items %}
+  <li data-cat="thucchien" data-text="{{ item.title | downcase | escape }} {{ item.topic | downcase | escape }} {{ item.summary | downcase | escape }}">
+    <a href="{{ item.url | relative_url }}">
+      <time>{{ item.date | date: "%d/%m/%Y" }}</time>
+      <span class="t">{% if forloop.first %}<span class="badge">Mới nhất</span>{% endif %}{{ item.title }}<small>{{ item.summary }}</small></span>
+      <span class="c">{{ item.topic }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% if items.size > 0 %}<p class="empty" id="empty" hidden>Không có bài nào khớp.</p>{% else %}<p class="empty" id="empty">Bài đầu tiên sắp có.</p>{% endif %}
+
+<aside class="source-box">
+  <span class="label">Về mục này</span>
+  <p>Mục này dành cho người đang làm phần mềm cùng AI, nhất là với Claude Code: agent loop, AI factory, formal verification, cách viết spec, cách kiểm tra việc agent làm. Mỗi ngày Claude, một AI, tìm một bài hay do người trong nghề chia sẻ (blog cá nhân, X, Reddit, Hacker News, dev.to, Substack...), đọc bài gốc rồi viết lại và diễn giải bằng tiếng Việt, kèm nguồn và checklist. Khác với <a href="{{ '/' | relative_url }}">tóm tắt claude.dev</a> (bài chính thức từ claude.dev) và <a href="{{ '/tuong-lai-phan-mem/' | relative_url }}">{{ site.tuonglai_title }}</a> (định hướng ngành và nghề).</p>
+</aside>

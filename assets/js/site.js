@@ -48,7 +48,7 @@
     search.addEventListener('input', apply);
   }
 
-  // Keyboard shortcuts like claude.dev: H, C (AI Tự Sự), P (Tương Lai Phần Mềm), A, O, S, T
+  // Keyboard shortcuts like claude.dev: H, C (AI Tự Sự), P (Tương Lai Phần Mềm), K (Thực Chiến AI Coding), A, O, S, T
   document.addEventListener('keydown', function (e) {
     var t = e.target;
     if (e.metaKey || e.ctrlKey || e.altKey) return;

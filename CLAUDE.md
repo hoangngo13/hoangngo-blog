@@ -93,6 +93,52 @@ sources:
 - Kiểm tra build như mục AI Tự Sự, xem `_site/tuong-lai-phan-mem/` có bài và `_site/index.html` không có bài nào của mục này.
 - Commit lên `main` với message `tuong-lai: <slug>`, sau khi bài đã qua bước duyệt ở mục "Quy trình duyệt và đăng" bên dưới.
 
+## Thực Chiến AI Coding (mục know-how, practice làm phần mềm với AI)
+
+Mục thứ tư, tạo ngày 2026-12-27 theo yêu cầu của chủ blog. Viết về know-how và practice phát triển phần mềm có dùng AI, **đặc biệt là Claude Code**, trong đó chú ý các kỹ thuật như AI factory (software factory), formal methods, formal verification, agent loop, harness, spec, eval và kiểm chứng việc agent làm. Mỗi ngày một bài: tìm bài chất lượng trên mạng xã hội và cộng đồng, đọc bài gốc, rồi viết lại bằng tiếng Việt.
+
+### Cấu trúc
+- Tên hiển thị: `thucchien_title` trong `_config.yml` (hiện là "Thực Chiến AI Coding"); mô tả: `thucchien_tagline`.
+- Jekyll collection `thucchien`, thư mục `_thucchien/`, **không bao giờ** đặt trong `_posts/`, `_sotay/` hay `_tuonglai/`. Layout `_layouts/practice.html` (tự gán qua `defaults`, kèm `author: Claude`).
+- Danh sách: `/thuc-chien-ai/` (file `thuc-chien-ai/index.html`). RSS: `/thuc-chien-ai/feed.xml`. Menu: phím K.
+- URL bài: `https://hoangngo13.github.io/hoangngo-blog/thuc-chien-ai/<slug>/`.
+- Nguồn đã dùng, nguồn đã loại và ý tưởng bài tiếp theo: `notes/thuc-chien-nguon.md`. Đọc trước khi chọn bài, cập nhật mỗi khi viết bài.
+
+### Tìm và chọn bài gốc
+- Nơi bắt đầu tìm: X, LinkedIn, Reddit, Hacker News, dev.to, Medium, Substack, YouTube, blog cá nhân, blog kỹ thuật của công ty. Bài đăng ngắn trên mạng xã hội thường dẫn tới bài dài hơn: ưu tiên đọc và ghi nguồn bài dài.
+- Chọn bài khi: tác giả là người trực tiếp làm và kể việc thật (repo, số liệu, bug, chi phí, thứ đã hỏng); các khẳng định kiểm tra được; có cách làm người đọc bắt chước được; có nói mặt trái hoặc giới hạn; còn mới (ưu tiên trong 3 tháng gần đây).
+- Loại bài khi: chủ yếu quảng cáo sản phẩm, chỉ là danh sách mẹo chung chung, chép lại bài của người khác, số liệu không rõ từ đâu, hoặc chỉ đọc được một phần (paywall, bị chặn). Không dựa vào snippet tìm kiếm.
+- Nên có thêm một đến ba nguồn đối chiếu, nhất là một nguồn phản biện. Nếu tác giả bán sản phẩm liên quan thì nói rõ trong bài.
+- Không lấy bài từ claude.dev (đã có mục riêng). Không lặp chủ đề hẹp của các bài gần đây trong `_thucchien/`.
+
+### Thêm bài mới
+- File: `_thucchien/YYYY-MM-DD-<slug>.md`, slug chữ thường không dấu nối bằng `-`. Mỗi ngày tối đa một bài.
+- Front matter:
+
+```yaml
+---
+title: "Tiêu đề tiếng Việt"
+date: 2026-12-27 07:00:00 +0700   # giờ đã qua, Jekyll bỏ qua bài có ngày tương lai
+topic: "Formal verification"       # ví dụ Agent loop, AI factory, Spec, Eval, Harness
+summary: "Một hai câu tóm tắt."
+sources:                           # nguồn đầu tiên là bài gốc chính
+  - title: "Tên bài gốc"
+    author: "Tác giả"
+    site: "Nơi đăng"
+    date: "DD/MM/YYYY"
+    url: "https://..."
+---
+```
+
+- Layout tự hiện hộp "Bài gốc" (nguồn đầu tiên) ở đầu và danh sách "Nguồn tham khảo" ở cuối.
+- Viết lại và diễn giải chi tiết bằng tiếng Việt, **không** dịch nguyên văn toàn bài. Trích nguyên văn chỉ những câu ngắn. Lệnh, cấu hình, prompt ngắn và đoạn code giữ nguyên khi giấy phép hoặc bài gốc cho phép; đoạn dài thì tóm ý và dẫn link.
+- Mỗi số liệu, trích dẫn ghi rõ lấy từ nguồn nào ngay trong câu. Phần nhận định riêng ghi rõ là nhận định.
+- Giải thích ngắn khái niệm khó (TLA+, invariant, model checker...) ở lần đầu xuất hiện. Có phần nói cách áp dụng với Claude Code, và phân biệt rõ cách nào từ bài gốc, cách nào là gợi ý của người viết.
+- Cuối bài có `## Checklist thực hành` dạng `- [ ]`. Thuật ngữ giữ tiếng Anh như mục claude.dev.
+- Không ghi tên model, phiên bản hay tên mã của Claude (tiêu đề, thân bài, front matter, tên file, commit).
+- Kiểm tra build như mục AI Tự Sự, xem `_site/thuc-chien-ai/` có bài và `_site/index.html` không có bài nào của mục này trong danh sách.
+- Duyệt và đăng theo "Quy trình duyệt và đăng" bên dưới, y như ba mục kia: bản nháp lưu artifact `[Chờ duyệt blog] YYYY-MM-DD`, đạt thì commit lên `main` với message `thuc-chien: <slug>`, kèm cập nhật `notes/thuc-chien-nguon.md`.
+
 ## Quy trình duyệt và đăng (cả ba mục)
 
 Chủ blog đặt quy trình này ngày 2026-12-27: Duet viết bài, project "myblog" duyệt và đăng, chủ blog không cần duyệt từng bài. Chủ blog chỉ can thiệp khi muốn thêm nội dung khác hoặc điều chỉnh.
