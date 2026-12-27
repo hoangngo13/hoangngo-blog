@@ -160,8 +160,8 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
 .source-box.sources ol { margin: 10px 0 0; padding-left: 22px; }
 .source-box.sources li { margin: 6px 0; line-height: 1.5; }
 
-/* Khung "Đọc theo thứ tự" ở /ai-coding/: chừa chỗ cho thanh menu dính ở trên khi nhảy tới */
-#loat-bai { scroll-margin-top: 90px; }
+/* Nhảy tới mục lục, nguồn hay khung "Đọc theo thứ tự" thì chừa chỗ cho thanh menu dính ở trên */
+html { scroll-padding-top: 84px; }
 
 /* AI Coding (collection thucchien): menu có thêm mục nên được xuống dòng */
 @media (min-width: 681px) {
