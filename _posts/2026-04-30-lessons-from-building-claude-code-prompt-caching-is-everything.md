@@ -22,6 +22,15 @@ Cache là **khớp tiền tố (prefix match)**: API cache mọi thứ từ đ�
 
 Các lần hỏng trước đây: một timestamp chi tiết trong system prompt tĩnh; xáo trộn thứ tự tool không tất định; thay đổi tham số tool (như danh sách agent mà tool Agent gọi được).
 
+- **System prompt, tools** Đổi ở đây thì cả bốn tầng mất cache.
+- **`CLAUDE.md`** Đổi ở đây thì mất cache từ tầng này trở xuống.
+- **Context phiên** Đổi ở đây thì mất cache từ tầng này trở xuống.
+- {:.hl} **Message hội thoại** Thêm message mới vào cuối thì mọi phần phía trước vẫn cache hit.
+{: .layers}
+
+Hình 1. Đổi ở tầng nào thì mất cache từ tầng đó trở xuống, nên thông tin mới nên đi vào tầng cuối. Tự vẽ theo quy tắc khớp tiền tố trong bài gốc của Thariq Shihipar.
+{: .caption}
+
 ## 2. Dùng message để cập nhật
 
 Sửa prompt để phản ánh thông tin mới (giờ, file đã đổi) gây cache miss. Thay vào đó, truyền cập nhật trong message của lượt tiếp theo. Claude Code thêm thẻ `<system-reminder>` vào user message hoặc tool result kế tiếp.
@@ -43,6 +52,16 @@ Tool nằm trong prefix được cache, nên thêm hay bớt một tool làm m�
 Compact tóm tắt hội thoại khi context đầy rồi tiếp tục với bản tóm tắt. Cách ngây thơ (một call riêng với system prompt riêng, không tool) lệch khỏi prefix từ token đầu tiên, nên cả hội thoại bị tính giá input chưa cache.
 
 Giải pháp, **fork an toàn với cache**: call compact dùng lại *chính xác* system prompt, context user/system và định nghĩa tool của phiên mẹ, đặt message của phiên mẹ lên trước và nối prompt compact như một user message mới. Request khớp prefix nên cache hit; call fork tốn **1/10** và tạo bản tóm tắt ~20K token. Chừa một "vùng đệm compact" trong context cho message compact và token output của bản tóm tắt.
+
+| Phần của request | Cách ngây thơ | Fork an toàn với cache |
+|---|---|---|
+| System prompt | Riêng, khác phiên mẹ | Y hệt phiên mẹ |
+| Định nghĩa tool | Không có | Y hệt phiên mẹ |
+| Prompt compact | Nằm trong một call riêng | Nối vào cuối như một user message mới |
+| Cache | Lệch từ token đầu tiên, trả giá input chưa cache | Khớp prefix, tốn 1/10 |
+
+Bảng 1. Hai cách gọi compact. Nguồn: bài gốc của Thariq Shihipar trên claude.dev, 30/04/2026.
+{: .caption}
 
 ## Bài học
 
