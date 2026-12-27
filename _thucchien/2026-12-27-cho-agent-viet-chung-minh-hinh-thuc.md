@@ -1,6 +1,8 @@
 ---
 title: "Cho agent viết chứng minh hình thức: bug thật tìm được, và cái bẫy 'xanh mà sai'"
 date: 2026-12-27 11:00:00 +0700
+redirect_from:
+  - /thuc-chien-ai/cho-agent-viet-chung-minh-hinh-thuc/
 topic: "Formal verification"
 summary: "Ryan McCue cho coding agent viết bảy chứng minh bằng TLA+ và Lean 4 trên hai codebase, bắt được những bug mà test đã bỏ sót. Bài kể lại cách làm, cái giá phải trả, vì sao một chứng minh xanh vẫn có thể sai, và cách thử với Claude Code từ một invariant duy nhất."
 sources:
