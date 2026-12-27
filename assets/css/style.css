@@ -8,6 +8,7 @@
   --ink-2: #c3bfb4;
   --muted: #8f8b82;
   --line: #33312e;
+  --shade: rgba(236,233,224,.22);
   --accent: #d97757;
   --accent-ink: #e8906f;
   --code-bg: #111110;
@@ -25,6 +26,7 @@
   --ink-2: #3d3d3a;
   --muted: #73726c;
   --line: #e3dfd3;
+  --shade: rgba(20,20,19,.18);
   --accent-ink: #b85c3e;
   --code-bg: #1f1e1d;
 }
@@ -109,9 +111,12 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
 .code-label { position: absolute; top: 8px; left: 14px; font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #a8a49a; }
 .copy-btn { position: absolute; top: 6px; right: 8px; font: 600 10.5px var(--mono); text-transform: uppercase; letter-spacing: .06em; background: transparent; border: 1px solid #4a4844; color: #cfcac0; border-radius: 5px; padding: 3px 8px; cursor: pointer; }
 .copy-btn:hover { border-color: var(--accent); color: #fff; }
-.prose table { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 15px; display: block; overflow-x: auto; }
-.prose th, .prose td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-.prose th { font: 600 11.5px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.prose table { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 15px; line-height: 1.55; display: block; overflow-x: auto;
+  /* bóng mờ ở mép phải khi bảng còn cuộn ngang được */
+  background: linear-gradient(to left, var(--bg) 40%, transparent) right / 56px 100% no-repeat local, linear-gradient(to left, var(--shade), transparent) right / 28px 100% no-repeat scroll; }
+.prose th, .prose td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; min-width: 7.5em; }
+.prose table:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.prose th { font: 650 13.5px/1.4 var(--sans); color: var(--muted); vertical-align: bottom; }
 .prose .checklist, .prose ul.task-list { list-style: none; padding-left: 0; }
 .prose li.task-list-item { padding-left: 4px; }
 .prose li.task-list-item input { margin-right: 10px; accent-color: var(--accent); }
@@ -161,3 +166,65 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
   .nav { flex-wrap: wrap; justify-content: flex-end; gap: 8px 18px; }
   .nav a, .nav button { white-space: nowrap; }
 }
+
+/* Hình minh hoạ trong bài (sơ đồ, bảng, biểu đồ). Cách viết: mục "Hình minh hoạ" trong CLAUDE.md.
+   Không cần JavaScript; nếu CSS không tải, chúng vẫn là danh sách và bảng đọc được. */
+.prose .caption { margin: -8px 0 32px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.prose :is(.flow, .layers, .tree, .bars) { list-style: none; padding: 0; margin: 24px 0 20px; font-size: 15px; line-height: 1.5; }
+.prose :is(.flow, .layers, .tree, .bars) li { margin: 0; }
+.prose :is(.flow, .layers) > li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--ink-2); overflow-wrap: break-word; }
+.prose :is(.flow, .layers) > li > strong:first-child { display: block; color: var(--ink); line-height: 1.35; margin-bottom: 3px; }
+.prose :is(.flow, .layers) > li.hl { border-color: var(--accent); }
+
+/* .flow: các bước nối nhau. Dọc trên điện thoại, ngang trên màn rộng (trừ .doc) */
+.prose .flow { counter-reset: buoc; display: grid; gap: 30px; }
+.prose .flow.tu-0 { counter-reset: buoc -1; }
+.prose .flow > li { position: relative; counter-increment: buoc; }
+.prose .flow > li::before { content: counter(buoc); display: block; font: 600 12px/1.4 var(--mono); color: var(--accent-ink); margin-bottom: 2px; }
+.prose .flow > li:not(:last-child)::after { content: ""; position: absolute; left: 50%; bottom: -19px; width: 8px; height: 8px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: translateX(-50%) rotate(45deg); }
+/* .loop: bước cuối quay về bước 1 */
+.prose .flow.loop { position: relative; padding-bottom: 48px; }
+.prose .flow.loop::after { content: "↺ Rồi quay lại bước 1"; position: absolute; inset: auto 0 0; font-size: 14px; color: var(--muted); text-align: center; border: 1px dashed var(--muted); border-radius: 8px; padding: 4px 12px; }
+@media (min-width: 681px) {
+  .prose .flow:not(.doc) { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 26px; }
+  .prose .flow:not(.doc) > li:not(:last-child)::after { left: auto; right: -17px; bottom: auto; top: 50%; transform: translateY(-50%) rotate(-45deg); }
+}
+
+/* .layers: các tầng của một kiến trúc, tầng trên cùng viết trước */
+.prose .layers { display: grid; gap: 6px; }
+@media (min-width: 681px) {
+  .prose .layers > li:has(> strong:first-child) { display: grid; grid-template-columns: 200px 1fr; gap: 16px; }
+}
+
+/* .tree: phân nhánh, viết bằng danh sách lồng nhau */
+.prose .tree ul { list-style: none; margin: 0; padding: 0 0 0 9px; }
+.prose .tree ul > li { position: relative; padding: 7px 0 0 20px; color: var(--ink-2); }
+.prose .tree ul > li::before { content: ""; position: absolute; left: 0; top: 0; width: 13px; height: 19px; border: solid var(--muted); border-width: 0 0 1px 1px; border-radius: 0 0 0 5px; }
+.prose .tree ul > li:not(:last-child)::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1px solid var(--muted); }
+.prose .tree > li + li { margin-top: 16px; }
+.prose .tree strong { color: var(--ink); }
+
+/* .bars: biểu đồ thanh ngang. Mỗi dòng có --v (và --from nếu là khoảng), cả danh sách có --max */
+.prose .bars { display: grid; gap: 14px; }
+.prose .bars > li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; }
+.prose .bars > li > strong { font-variant-numeric: tabular-nums; }
+.prose .bars > li::after { content: ""; flex: 0 0 100%; height: 12px; border-radius: 4px;
+  --a: calc(var(--from, 0) / var(--max) * 100%); --b: calc(var(--v) / var(--max) * 100%);
+  background: linear-gradient(to right, var(--bg-2) var(--a), var(--accent) var(--a), var(--accent) var(--b), var(--bg-2) var(--b)); }
+
+/* SVG viết thẳng trong bài: khung rộng 360, chỉ dùng các lớp dưới đây để đổi màu theo sáng/tối */
+.prose figure { margin: 24px 0 32px; }
+.prose figure figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.prose svg.viz { display: block; width: 100%; max-width: 480px; height: auto; margin: 0 auto; }
+.viz text { font: 13px var(--sans); fill: var(--ink-2); }
+.viz .b { font-weight: 650; fill: var(--ink); }
+.viz .m { text-anchor: middle; }
+.viz .box { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+.viz .hl { fill: var(--surface); stroke: var(--accent); stroke-width: 1.5; }
+.viz .area { fill: var(--bg-2); stroke: var(--muted); stroke-dasharray: 4 4; }
+.viz .line { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+.viz .dash { stroke-dasharray: 4 4; }
+.viz-tip { fill: var(--muted); }
+
+/* Ảnh thật, đặt trong assets/img/<slug>/ */
+.prose img { display: block; max-width: 100%; height: auto; margin: 24px auto 20px; border-radius: 10px; border: 1px solid var(--line); }

@@ -111,6 +111,11 @@
     pre.appendChild(btn);
   });
 
+  // Tables that scroll sideways can be reached and scrolled with the keyboard
+  prose.querySelectorAll('table').forEach(function (t) {
+    if (t.scrollWidth > t.clientWidth) t.tabIndex = 0;
+  });
+
   // Reading progress bar
   var bar = document.getElementById('progress-bar');
   var onScroll = function () {
