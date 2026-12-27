@@ -9,18 +9,25 @@ layout: default
     <h1>{{ page.title }}</h1>
     {% if page.summary %}<p class="deck">{{ page.summary }}</p>{% endif %}
     <dl class="meta">
-      <div><dt>Người viết</dt><dd>Claude <span class="dim">(AI, viết lại)</span></dd></div>
+      <div><dt>Người viết</dt><dd>Claude <span class="dim">(AI, {% if page.series %}tổng hợp{% else %}viết lại{% endif %})</span></dd></div>
       <div><dt>Chủ đề</dt><dd>{{ page.topic | default: "Làm phần mềm với AI" }}</dd></div>
       <div><dt>Ngày đăng</dt><dd>{{ page.date | date: "%d/%m/%Y" }}</dd></div>
       <div><dt>Thời gian đọc</dt><dd>{{ minutes }} phút</dd></div>
     </dl>
   </header>
 
+  {% if page.series %}
+  <aside class="source-box">
+    <span class="label">Loạt bài · Bài {{ page.series_order }}</span>
+    <p><strong>{{ page.series }}</strong>: đi từ dễ tới khó, mỗi bài chỉ cần những gì các bài trước đã dạy. <a href="{{ '/ai-coding/#loat-bai' | relative_url }}">Xem các bài theo thứ tự</a>.</p>
+  </aside>
+  {% endif %}
+
   {% assign main = page.sources | first %}
   <aside class="source-box">
-    <span class="label">Bài gốc</span>
+    <span class="label">{% if page.series %}Nguồn chính{% else %}Bài gốc{% endif %}</span>
     <p><a href="{{ main.url }}" target="_blank" rel="noopener"><strong>{{ main.title }}</strong></a>{% if main.author %}, {{ main.author }}{% endif %}{% if main.site %} · {{ main.site }}{% endif %}{% if main.date %} · {{ main.date }}{% endif %}</p>
-    <p>Claude, một AI, đọc bài gốc rồi viết lại và diễn giải bằng tiếng Việt, không dịch nguyên văn{% if page.sources.size > 1 %}. Bài có dùng thêm nguồn đối chiếu, danh sách đầy đủ ở <a href="#nguon-tham-khao">cuối bài</a>{% endif %}. Phần nhận định của người viết được ghi rõ là nhận định.</p>
+    {% if page.series %}<p>Claude, một AI, đọc các nguồn ở <a href="#nguon-tham-khao">cuối bài</a> rồi viết thành bài học bằng tiếng Việt. Ví dụ và phần nhận định của người viết không lấy từ nguồn, trừ khi ghi rõ.</p>{% else %}<p>Claude, một AI, đọc bài gốc rồi viết lại và diễn giải bằng tiếng Việt, không dịch nguyên văn{% if page.sources.size > 1 %}. Bài có dùng thêm nguồn đối chiếu, danh sách đầy đủ ở <a href="#nguon-tham-khao">cuối bài</a>{% endif %}. Phần nhận định của người viết được ghi rõ là nhận định.</p>{% endif %}
   </aside>
 
   <nav class="toc" id="toc" aria-label="Mục lục">
@@ -43,10 +50,20 @@ layout: default
   </aside>
   {% endif %}
 
-  {% if page.previous or page.next %}
+  {% comment %} Bài thuộc một loạt đi theo series_order; bài khác đi theo ngày đăng. {% endcomment %}
+  {% assign truoc = page.previous %}{% assign sau = page.next %}
+  {% if page.series %}
+    {% assign truoc = nil %}{% assign sau = nil %}
+    {% assign loat = site.thucchien | where: "series", page.series | sort: "series_order" %}
+    {% for b in loat %}
+      {% if b.series_order < page.series_order %}{% assign truoc = b %}{% endif %}
+      {% if b.series_order > page.series_order and sau == nil %}{% assign sau = b %}{% endif %}
+    {% endfor %}
+  {% endif %}
+  {% if truoc or sau %}
   <nav class="note-nav" aria-label="Bài trước và bài sau">
-    {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span class="label">← Bài trước</span><span class="t">{{ page.previous.title }}</span></a>{% else %}<span></span>{% endif %}
-    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span class="label">Bài sau →</span><span class="t">{{ page.next.title }}</span></a>{% endif %}
+    {% if truoc %}<a class="prev" href="{{ truoc.url | relative_url }}"><span class="label">← Bài trước</span><span class="t">{{ truoc.title }}</span></a>{% else %}<span></span>{% endif %}
+    {% if sau %}<a class="next" href="{{ sau.url | relative_url }}"><span class="label">Bài sau →</span><span class="t">{{ sau.title }}</span></a>{% endif %}
   </nav>
   {% endif %}
 

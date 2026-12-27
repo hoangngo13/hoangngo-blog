@@ -11,6 +11,18 @@ summary: "Know-how và practice làm phần mềm với AI, nhất là Claude Co
   <p class="tagline">{{ site.thucchien_tagline }}</p>
 </section>
 
+{% assign loat = site.thucchien | where: "series", "Formal methods từ đầu" | sort: "series_order" %}
+{% if loat.size > 0 %}
+<aside class="source-box sources" id="loat-bai">
+  <span class="label">Mới bắt đầu? Đọc theo thứ tự này</span>
+  <p><strong>{{ loat.first.series }}</strong>: loạt bài cho người chưa biết gì về formal methods và formal verification, đi từ dễ tới khó.</p>
+  <ol>
+    {% for b in loat %}{% capture dau %}{{ b.series }}, bài {{ b.series_order }}: {% endcapture %}<li value="{{ b.series_order }}"><a href="{{ b.url | relative_url }}">{{ b.title | remove_first: dau }}</a></li>
+    {% endfor %}
+  </ol>
+</aside>
+{% endif %}
+
 {% if items.size > 0 %}
 <div class="filters" role="toolbar" aria-label="Tìm trong {{ site.thucchien_title }}">
   <span class="label">{{ items.size }} bài</span>

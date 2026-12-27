@@ -2,6 +2,7 @@
 
 Thư mục `notes/` không được build lên site. Cách chọn nguồn: xem mục "AI Coding" trong `CLAUDE.md`.
 Đánh dấu ★ = nguồn mạnh, đáng viết thành bài riêng.
+Loạt "Formal methods từ đầu" đi trước các ý tưởng ở đây, nguồn và lộ trình riêng: `formal-methods-lo-trinh.md`.
 
 ## Dùng trong bài 1 (cho-agent-viet-chung-minh-hinh-thuc, đăng 27/12), đọc ngày 2026-12-27
 - ★ Bài gốc chính: Ryan McCue, "I had my coding agents write formal proofs, and they actually found bugs", 02/12/2026. https://ryanmccue.ca/writing/coding-agents-formal-proofs/

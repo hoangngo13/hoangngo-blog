@@ -127,6 +127,14 @@ Mục thứ tư, tạo ngày 2026-12-27 theo yêu cầu của chủ blog. Viết
 - URL bài: `https://hoangngo13.github.io/hoangngo-blog/ai-coding/<slug>/`.
 - Nguồn đã dùng, nguồn đã loại và ý tưởng bài tiếp theo: `notes/thuc-chien-nguon.md`. Đọc trước khi chọn bài, cập nhật mỗi khi viết bài.
 
+### Loạt bài "Formal methods từ đầu" (đang viết, đi trước mọi chủ đề khác)
+Chủ blog yêu cầu ngày 2026-12-27: cần bài nền tảng về formal methods và formal verification, từ đơn giản tới phức tạp.
+- Lộ trình, trạng thái từng bài, nguồn và quy tắc viết riêng: `notes/formal-methods-lo-trinh.md`. Mỗi ngày viết bài có số nhỏ nhất còn `chưa viết`, đúng thứ tự, cho tới khi hết. Trong thời gian đó mục này không đăng chủ đề khác.
+- Tiêu đề mang số: `Formal methods từ đầu, bài N: ...`. Front matter thêm `series: "Formal methods từ đầu"` và `series_order: N`; blog tự nối bài trước, bài sau và tự đưa bài vào khung "Đọc theo thứ tự" ở `/ai-coding/`.
+- Nguồn là tài liệu dạy tốt (sách, giáo trình, hướng dẫn chính thức, người trong nghề có uy tín), **cũ cũng được**. Các quy tắc ưu tiên bài mới và bài từ mạng xã hội ở dưới không áp dụng cho loạt này.
+- Bài 1 được đăng cùng ngày 27/12 với bài đầu của mục vì chủ blog yêu cầu. Từ bài 2, vẫn mỗi ngày tối đa một bài.
+- Khi lưu nháp hoặc đăng bài, cập nhật cột trạng thái trong file lộ trình (`chờ duyệt`, `đã đăng`). Lượt chạy không đẩy được lên kho thì người duyệt cập nhật khi đăng.
+
 ### Tìm và chọn bài gốc
 - Nơi bắt đầu tìm: X, LinkedIn, Reddit, Hacker News, dev.to, Medium, Substack, YouTube, blog cá nhân, blog kỹ thuật của công ty. Bài đăng ngắn trên mạng xã hội thường dẫn tới bài dài hơn: ưu tiên đọc và ghi nguồn bài dài.
 - Chọn bài khi: tác giả là người trực tiếp làm và kể việc thật (repo, số liệu, bug, chi phí, thứ đã hỏng); các khẳng định kiểm tra được; có cách làm người đọc bắt chước được; có nói mặt trái hoặc giới hạn; còn mới (ưu tiên trong 3 tháng gần đây).
