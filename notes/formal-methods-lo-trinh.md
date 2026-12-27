@@ -89,13 +89,13 @@ Mã nguồn trong ngoặc trỏ tới danh sách ở dưới. "Ví dụ" có fil
 ### 8. TLA+ lần đầu: viết lại bài 7 bằng công cụ thật
 - **Trả lời:** công cụ thật trông thế nào, cho thêm được gì so với 30 dòng Python?
 - **Khái niệm mới:** TLA+, PlusCal, TLC. Chỉ dạy đủ cú pháp cho đúng ví dụ này, đặt cạnh bản Python từng phần.
-- **Ví dụ:** cùng bài toán rút tiền của bài 7. **Chưa chạy thử**, xem "Việc cần chuẩn bị".
+- **Ví dụ:** `bai-08/`, cùng bài toán rút tiền của bài 7. TLC tìm ra đúng đường đi mà 30 dòng Python đã tìm: cả hai lệnh cùng xem số dư, rồi cùng trừ, còn −1. Bản sửa (`RutTienSua.tla`) chỉ bỏ một nhãn, để xem và trừ thành một bước, và không còn lỗi.
 - **Nguồn:** T1, T2, T3, T4, A1.
 
 ### 9. "Không bao giờ xấu" và "rồi sẽ tốt": safety và liveness
 - **Trả lời:** hệ thống đứng im thì không làm gì sai, nhưng có đúng không?
 - **Khái niệm mới:** safety, liveness, fairness (chỉ mức yếu, giải thích bằng lời).
-- **Ví dụ:** lệnh rút tiền phải có lúc kết thúc. **Chưa chạy thử.**
+- **Ví dụ:** `bai-09/`, lệnh rút tiền phải có lúc xong. Luật "không âm" vẫn giữ, nhưng TLC chỉ ra một lượt chạy trong đó một lệnh xong rồi hệ thống đứng im mãi (`Stuttering`). Thêm chữ `fair` trước `process` thì qua.
 - **Nguồn:** T5, T6, F3.
 
 ### 10. Khi không đếm hết được: chứng minh là gì
@@ -113,19 +113,19 @@ Mã nguồn trong ngoặc trỏ tới danh sách ở dưới. "Ví dụ" có fil
 ### 12. Dafny lần đầu: hàm đi kèm hợp đồng
 - **Trả lời:** ngôn ngữ lập trình có sẵn spec thì viết code ra sao?
 - **Khái niệm mới:** `requires`, `ensures` (chính là precondition, postcondition của bài 2), kiểm lúc biên dịch.
-- **Ví dụ:** hàm giờ ca làm thêm lần nữa, rồi `Abs` như bài hướng dẫn chính thức. **Chưa chạy thử.**
+- **Ví dụ:** hàm giờ ca làm thêm lần nữa, trong `bai-12/`. Bản đúng: Dafny xác nhận. Bản lỗi của bài 1: Dafny từ chối và chỉ đúng dòng `ensures` không giữ được, không cần test nào.
 - **Nguồn:** D1.
 
 ### 13. Loop invariant: chứng minh một vòng lặp
 - **Trả lời:** vì sao Dafny không tự hiểu vòng lặp, và ta phải nói thêm gì?
 - **Khái niệm mới:** loop invariant (quy nạp của bài 10, áp vào vòng lặp), chứng minh vòng lặp dừng.
-- **Ví dụ:** tìm số lớn nhất trong mảng. **Chưa chạy thử.**
+- **Ví dụ:** `bai-13/`, tìm số lớn nhất trong mảng. Bỏ hết `invariant` thì cùng đoạn code đúng ấy lại không chứng minh được (2 lỗi); thêm ba dòng `invariant` thì qua.
 - **Nguồn:** D1.
 
 ### 14. Lean lần đầu: đọc và viết một chứng minh nhỏ
 - **Trả lời:** khi máy không tự chứng minh được thì người và máy chia việc thế nào?
 - **Khái niệm mới:** proof assistant, tactic (bước chứng minh), bộ kiểm chứng minh.
-- **Ví dụ:** hai số chẵn cộng lại là số chẵn (đã nhắc ở bài 1). **Chưa chạy thử.**
+- **Ví dụ:** `bai-14/`, hai số chẵn cộng lại là số chẵn (đã nhắc ở bài 1), rồi hàm giờ ca làm. Thử chứng minh điều sai "hai số lẻ cộng lại là số lẻ" thì Lean từ chối.
 - **Nguồn:** L1, L2.
 
 ### 15. Chọn công cụ nào, và khi nào thì đừng dùng
@@ -198,7 +198,9 @@ Dấu ✔ là đã đọc nguyên văn. Các nguồn khác mới đọc qua bả
 - Có hai dòng đó thì blog tự nối bài trước, bài sau theo số, và tự thêm bài vào khung "Đọc theo thứ tự" ở đầu trang `/ai-coding/`. Không cần viết link bài trước, bài sau bằng tay.
 - Ở `sources`, nguồn đầu tiên là nguồn chính. Chỉ ghi nguồn thật sự đã dùng trong bài.
 
-## Việc cần chuẩn bị
+## Ví dụ đã chạy sẵn
 
-- Code của bài 1, 3, 6, 7, 11 đã chạy ngày 2026-12-27 (bài 3 với Hypothesis 6.179, bài 11 với z3-solver 5.5).
-- Bài 8, 9 (TLA+), 12, 13 (Dafny), 14 (Lean) chưa có ví dụ chạy thử. Lịch viết hằng ngày có thể không cài được các công cụ này, nên cần chạy trước trong một task riêng, rồi lưu ví dụ và kết quả vào `notes/formal-methods-vi-du/`. Bài 8 tới lượt sớm nhất vào 03/01/2027.
+- Ví dụ của các bài 1, 3, 5 đến 9 và 11 đến 14 đã chạy thật ngày 2026-12-27. Code, kết quả, phiên bản và lệnh chạy ở `notes/formal-methods-vi-du/` (đọc `README.md` trong đó trước).
+- Lượt viết hằng ngày **không cần cài gì**: chép code và kết quả từ thư mục đó. Đổi ví dụ mà không chạy lại được thì đừng đưa vào bài.
+- Phần "cài đặt" trong bài 8, 12, 14: đọc trang cài đặt chính thức vào hôm viết rồi tóm lại, vì cách cài thay đổi theo phiên bản.
+- Bài 2, 4, 10, 15, 16 không có file sẵn. Bài 2, 4 chỉ cần Python thường, chạy được ngay trong lượt viết.

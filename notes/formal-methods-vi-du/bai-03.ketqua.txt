@@ -1,0 +1,4 @@
+Test ví dụ: qua
+Test tính chất: hỏng. Failing test case: test_tinh_chat(
+    ds=[0, 0],
+)

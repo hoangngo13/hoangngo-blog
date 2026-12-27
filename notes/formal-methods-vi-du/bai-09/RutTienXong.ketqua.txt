@@ -1,0 +1,14 @@
+Error: Temporal properties were violated.
+
+Error: The following behavior constitutes a counter-example:
+
+State 1: <Initial predicate>
+/\ so_du = 6
+/\ pc = (3 :> "XemVaTru" @@ 4 :> "XemVaTru")
+
+State 2: <XemVaTru>
+/\ so_du = 2
+/\ pc = (3 :> "XemVaTru" @@ 4 :> "Done")
+
+State 3: Stuttering
+7 states generated, 5 distinct states found, 0 states left on queue.

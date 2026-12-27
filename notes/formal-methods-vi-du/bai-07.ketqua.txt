@@ -1,0 +1,7 @@
+Hai bước rời:
+  lệnh 1 xem số dư: thấy đủ
+  lệnh 2 xem số dư: thấy đủ
+  lệnh 1 trừ 3, còn 3
+  lệnh 2 trừ 4, còn -1
+Một bước liền:
+  luật luôn giữ, đã duyệt 5 trạng thái

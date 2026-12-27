@@ -1,0 +1,4 @@
+abs: sai ở ca 22 -> 21
+chia lấy dư: không có ca nào sai
+(low + high) / 2: sai khi low = 536870912 high = 1610612736
+low + (high - low) / 2: luôn nằm giữa low và high

@@ -1,0 +1,2 @@
+'chan_cong_chan' does not depend on any axioms
+'gio_ca_dung' depends on axioms: [propext, Classical.choice, Quot.sound]

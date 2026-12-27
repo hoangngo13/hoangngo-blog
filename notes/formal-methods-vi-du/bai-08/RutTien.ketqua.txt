@@ -1,0 +1,23 @@
+Error: Invariant KhongAm is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ so_du = 6
+/\ pc = (3 :> "Xem" @@ 4 :> "Xem")
+
+State 2: <Xem>
+/\ so_du = 6
+/\ pc = (3 :> "Tru" @@ 4 :> "Xem")
+
+State 3: <Xem>
+/\ so_du = 6
+/\ pc = (3 :> "Tru" @@ 4 :> "Tru")
+
+State 4: <Tru>
+/\ so_du = 3
+/\ pc = (3 :> "Done" @@ 4 :> "Tru")
+
+State 5: <Tru>
+/\ so_du = -1
+/\ pc = (3 :> "Done" @@ 4 :> "Done")
+
+13 states generated, 11 distinct states found, 2 states left on queue.
