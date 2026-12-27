@@ -3,7 +3,7 @@
 Thư mục `notes/` không được build lên site. Cách chọn nguồn: xem mục "Thực Chiến AI Coding" trong `CLAUDE.md`.
 Đánh dấu ★ = nguồn mạnh, đáng viết thành bài riêng.
 
-## Dùng trong bài 1 (cho-agent-viet-chung-minh-hinh-thuc, 27/12, đang chờ duyệt), đọc ngày 2026-12-27
+## Dùng trong bài 1 (cho-agent-viet-chung-minh-hinh-thuc, đăng 27/12), đọc ngày 2026-12-27
 - ★ Bài gốc chính: Ryan McCue, "I had my coding agents write formal proofs, and they actually found bugs", 02/12/2026. https://ryanmccue.ca/writing/coding-agents-formal-proofs/
   7 chứng minh TLA+/Lean, bug thật, scratch break, model bị cũ, tests/formal/. Cùng tác giả còn bài về review nhiều model và cho agent tự chạy app để QA, có thể viết sau.
 - ★ Adithya Chandra, "Finding Bugs Early with AI-Assisted Modeling and Simulation", Confluent Developer, 17/12/2026. https://developer.confluent.io/blog/finding-bugs-early-with-ai/
