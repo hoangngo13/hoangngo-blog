@@ -37,6 +37,34 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 - Dùng lại: Pragmatic Engineer 2025 (3 pha OpenAI, nguyên tắc Ramp, tuần của Delta Palantir), Insight Partners phần 1 (cổng vào, kill triggers, IP), First Round.
 - Không dùng được: patronus.ai/blog/day-in-the-life-of-an-fde (trang tuyển dụng, không có bài).
 
+## Dùng trong bài 4 (fde-thoi-agent), đọc ngày 2026-12-26
+- ★ Tin tuyển Anthropic FDE (Applied AI): deliverable là MCP server, sub-agent, agent skill; đi lại 25–50%.
+- ★ Anthropic Engineering, "Demystifying evals for AI agents", 09/01/2026. https://anthropic.com/engineering/demystifying-evals-for-ai-agents
+  20–50 task từ lỗi thật, 3 loại grader, capability vs regression, pass@k vs pass^k, đọc transcript.
+- Anthropic Engineering, "Equipping agents for the real world with Agent Skills", 16/10/2025. https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills
+- Gergely Orosz, "The Pulse: Forward deployed engineering heats up again", 24/05/2026. https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
+  OpenAI Deployment Company, đơn vị FDE riêng của Anthropic, Google Cloud, ước đoán 25/50/25, Aaron Levie về MCP/Skills.
+- New Relic, "Do You Need Forward Deployed Engineers?", 27/10/2026 (blog nhà cung cấp). https://newrelic.com/blog/ai/do-you-need-forward-deployed-engineers
+  Agent cần ngữ cảnh như nhân viên mới, eval chạy liên tục, số liệu Gartner/New Relic.
+- ibl.ai, "Why Evals Are the First Deliverable", 12/12/2026 (blog nhà cung cấp). https://ibl.ai/blog/forward-deployed-engineer-first-deliverable-evals
+- The New Stack, "Why OpenAI and Anthropic are hiring FDE teams", 28/05/2026. https://thenewstack.io/forward-deployed-engineers-ai/
+- Dùng lại: Sial (CIO).
+
+## Dùng trong bài 5 (kinh-te-cua-mo-hinh-fde), đọc ngày 2026-12-27
+- ★ Marc Andrusko, "The Palantirization of Everything", a16z, 16/01/2026. https://a16z.com/the-palantirization-of-everything/
+  Phản biện: khó sao chép Palantir, "expensive services businesses with a software valuation multiple", time-box 90 ngày, giới hạn kỹ sư/1M ARR, template mỗi quý.
+- ★ ICONIQ, "The FDE Advantage: Turning Deployment into Compounding Value", 2026. https://www.iconiq.com/growth/reports/the-fde-advantage-turning-deployment-into-compounding-value
+  37% dùng FDE, 30/29/25 gộp/phí riêng/lai, 38% coi là động cơ doanh thu, 3 ví dụ giá (40–45K, 500K pilot, 10K/ngày), lương 73/27, ElevenLabs 12→60+.
+- ★ Gartner press release 29/09/2026 (Mukul Saha). https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028
+  Dự đoán 70% bỏ, <20% thành tính năng lõi, "FDE washing", khuyến nghị cho bên mua. Hợp cho bài "FDE nhìn từ phía khách hàng".
+- Lak Ananth, "The Forward Deployed Engineer dilemma", N47, 22/09/2025. https://n47.com/insights/the-forward-deployed-engineer-dilemma
+  Margin dịch vụ 30–40% vs phần mềm 70–80%+, Palantir 80%+, khi nào nên/không nên. (Số S&M 2025 trong bài lệch ngày đăng, không dùng.)
+- Adam Spatacco, Motley Fool, 08/10/2026. https://www.fool.com/investing/2026/10/08/palantir-looks-like-a-consulting-company-its-numbe/
+  Q2 Palantir: 1,94 tỷ USD, +93%, margin hoạt động điều chỉnh 62%, 220 deal ≥1M.
+- Agentic Exits, "Forward-deployed engineers: services or software?", 18/12/2026. https://agenticexits.com/insights/forward-deployed-engineers-services-or-software
+  Tách margin Salesforce FY2026 (thuê bao ~82,7%, dịch vụ ~-15,8%), bên mua chuẩn hoá chi phí FDE, OpenAI mua Tomoro (~150 FDE, 11/05/2026).
+- Dùng lại: a16z Schmidt 2025 (margin ServiceNow/Workday), First Round (Looker, Ironclad), Otter (SAP), Insight Partners bench (Databricks, lương).
+
 ## Chưa đọc kỹ, có thể dùng cho bài sau
 - The Pragmatic Engineer, "The Pulse: Forward deployed engineering heats up again". https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
 - CRV, "Forward deployed engineer". https://www.crv.com/content/forward-deployed-engineer
@@ -49,6 +77,7 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 1. ~~Một ngày của FDE ở OpenAI và Ramp~~ (đã viết thành bài 2, 24/12).
 6. ~~Đường vào nghề FDE: tuyển từ đâu, phỏng vấn thế nào, side project~~ (đã viết thành bài 3, slug duong-vao-nghe-fde, 25/12).
 2. Product builder hay platform operator: chọn nghề nào (Sial + Orosz 2026).
-3. Kinh tế của mô hình FDE: services-led growth và phản biện (a16z + First Round).
-4. ~~FDE thời agent: MCP, skill, eval là "vật liệu" mới~~ (đã viết thành bài 4, slug fde-thoi-agent, ngày 26/12; bản nháp đang chờ chủ blog duyệt, chưa có trong repo. Đừng viết lại chủ đề này).
+3. ~~Kinh tế của mô hình FDE: services-led growth và phản biện~~ (đã viết thành bài 5, slug kinh-te-cua-mo-hinh-fde, ngày 27/12).
+4. ~~FDE thời agent: MCP, skill, eval là "vật liệu" mới~~ (đã viết thành bài 4, slug fde-thoi-agent, ngày 26/12).
 5. FDE như product discovery và vai trò platform (Cagan + Insight Partners).
+7. FDE nhìn từ phía khách hàng: mua thế nào, ký gì, rút lui ra sao (Gartner + Insight Partners phần 1).
