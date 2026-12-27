@@ -66,6 +66,16 @@ Về đi lại, The Pragmatic Engineer ghi nhận Palantir kỳ vọng khoảng 
 
 Ghép các nguồn lại, một dự án FDE có năm chặng khá rõ. Mỗi công ty gọi tên khác nhau, nhưng logic giống nhau.
 
+1. **Cổng vào** Khách đã sẵn sàng chưa, và khi nào thì dừng?
+2. **Khoanh vùng** Việc nào đáng làm nhất cho khách?
+3. **Chứng minh** Eval từ ví dụ của khách có đạt không?
+4. **Giao hàng** Đơn vị nhỏ nhất nào chạy trọn vẹn?
+5. **Rút lui** Khách tự vận hành được chưa?
+{: .flow .tu-0}
+
+Hình 1. Năm chặng của một dự án FDE và câu hỏi phải trả lời ở mỗi chặng. Tự vẽ, ghép từ mô tả của các công ty trong bài.
+{: .caption}
+
 ### Chặng 0: cổng vào, trước khi FDE đặt chân tới
 
 Ở bài thứ nhất trong loạt của Insight Partners (14/7/2026), Irudayaraj (Alteryx) nhấn mạnh rằng khách hàng *quan tâm* chưa có nghĩa là khách hàng *sẵn sàng*, và cho rằng nếu làm lại thì nên nói rõ từ đầu những điều gì phải đúng trước khi một FDE tham gia. Alteryx coi FDE là "năng lực khan hiếm" và đặt nó sau một cánh cổng nghiêm ngặt, cùng với đội sales engineering và customer success. Cũng người này đề nghị định nghĩa luôn **điều kiện dừng** ("kill triggers") trước khi bắt đầu xây.
@@ -121,6 +131,31 @@ Cách bàn giao cụ thể: ServiceNow chạy đợt chuyển giao kiến thức
 
 Nếu chỉ có năm chặng trên, FDE không khác một đội tư vấn giỏi là bao. Thứ tạo khác biệt, theo các nguồn, là phần việc diễn ra *sau lưng* khách hàng: biến những gì học được ở hiện trường thành sản phẩm cho mọi khách hàng khác.
 
+<figure>
+<svg class="viz" viewBox="0 0 360 312" role="img" aria-label="FDE nhận bài toán từ một khách hàng và giao lại giải pháp, đồng thời đưa mẫu lặp lại về đội sản phẩm; đội sản phẩm đưa tính năng chung tới mọi khách hàng khác">
+  <rect class="box" x="100" y="10" width="160" height="56" rx="8"/>
+  <text class="b m" x="180" y="34">Một khách hàng</text>
+  <text class="m" x="180" y="53">bài toán cụ thể</text>
+  <path class="line" d="M150 66 V120" marker-end="url(#mui-ten)"/>
+  <text x="86" y="98">bài toán</text>
+  <path class="line" d="M210 122 V68" marker-end="url(#mui-ten)"/>
+  <text x="220" y="98">giải pháp</text>
+  <rect class="hl" x="100" y="122" width="160" height="56" rx="8"/>
+  <text class="b m" x="180" y="146">FDE</text>
+  <text class="m" x="180" y="165">ở hiện trường</text>
+  <path class="line" d="M130 178 V204 H80 V244" marker-end="url(#mui-ten)"/>
+  <text x="90" y="226">mẫu lặp lại</text>
+  <rect class="box" x="10" y="246" width="140" height="56" rx="8"/>
+  <text class="b m" x="80" y="270">Đội sản phẩm</text>
+  <text class="m" x="80" y="289">và Research</text>
+  <path class="line" d="M150 274 H208" marker-end="url(#mui-ten)"/>
+  <rect class="box" x="210" y="246" width="140" height="56" rx="8"/>
+  <text class="b m" x="280" y="270">Khách khác</text>
+  <text class="m" x="280" y="289">dùng bản chung</text>
+</svg>
+<figcaption>Hình 2. Hai hướng làm việc của FDE: giao giải pháp cho một khách, và mang mẫu lặp lại về thành sản phẩm chung. Tự vẽ theo các ví dụ của OpenAI, Ramp, nCino và ServiceNow bên dưới.</figcaption>
+</figure>
+
 Các cơ chế cụ thể được kể lại:
 
 - **OpenAI** (The Pragmatic Engineer): chia sẻ kiến thức hai tuần một lần với đội Research, báo cáo định kỳ hai tuần với trưởng bộ phận Product và các PM, một kênh Slack nội bộ "FDE Field notes", bootcamp hằng quý. Ví dụ hay được nhắc: ở một khách hàng tổng đài giọng nói, FDE xây eval cho model giọng nói; khi model làm chưa tốt, đội mang dữ liệu về cho Research cải thiện model, và cải tiến đó vào cả Realtime API.
@@ -146,6 +181,15 @@ Các công ty đo rất khác nhau (theo Insight Partners, phần 2):
 - **Workato**: tăng trưởng mức sử dụng và tiêu thụ.
 - **Wonderful**: giá trị tạo ra cho khách, và sự phát triển tự định hướng của chính FDE.
 - **Ramp** (The Pragmatic Engineer): "We win when our customers win", đo bằng kết quả của khách, không bằng số tính năng ship.
+
+| Công ty | Ai làm cùng FDE | Đưa bài học về sản phẩm | Đo thành công |
+|---|---|---|---|
+| ServiceNow | Một pod, FDE sở hữu bài toán | Làm cùng đội platform, vào sản phẩm quý sau | Kích hoạt sang mở rộng, số tài sản được sản phẩm hoá |
+| Databricks | Đi cặp với deployment strategist | Giữ quyền sở hữu phần tái sử dụng được | Giá trị kinh doanh, rồi mức dùng nền tảng |
+| Ramp | Pod có trưởng nhóm kèm cặp người trẻ | "Generalize our work", tránh bản dựng một lần | Kết quả của khách |
+
+Bảng 1. Ba công ty đặt cạnh nhau theo ba phần vừa nói. Nguồn: Insight Partners (ServiceNow, Databricks), The Pragmatic Engineer (Ramp).
+{: .caption}
 
 Hai chi tiết về đãi ngộ cũng nói lên bản chất công việc. Databricks khi định mức lương cho FDE chỉ đặt trọng số phần kỹ sư phần mềm khoảng 40%, thấp hơn mức 70% đội từng giả định, vì đây không phải ghế "kỹ sư thuần". Và các lãnh đạo trong buổi thảo luận khuyên lương nên nặng phần cố định, vì thưởng gắn với kết quả ngắn hạn sẽ phạt kỹ sư vì những chậm trễ ngoài tầm kiểm soát của họ.
 
