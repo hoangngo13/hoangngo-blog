@@ -2,7 +2,7 @@
 title: "Luật mới của context engineering cho các model thế hệ Claude 5"
 original_title: "The new rules of context engineering for Claude 5 generation models"
 author: "Thariq Shihipar"
-category: engineering
+category: agents
 date: 2026-07-24 09:00:00 +0700
 original_read_time: "7 phút"
 source_url: "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/"

@@ -1,6 +1,8 @@
 ---
 title: "Một dự án FDE diễn ra thế nào: từ tuần đầu ở chỗ khách đến lúc tự rút lui"
 date: 2026-12-24 18:00:00 +0700
+redirect_from:
+  - /tuong-lai-phan-mem/mot-du-an-fde-dien-ra-the-nao/
 series: "FDE"
 topic: "Công việc thực tế"
 summary: "Bài thứ hai của loạt FDE đi vào công việc hằng ngày: một tuần của FDE trông ra sao, một dự án đi qua những pha nào ở OpenAI, ServiceNow, nCino, Ramp, làm sao đưa bài học về sản phẩm, đo thành công bằng gì, và vì sao mục tiêu cuối của FDE là tự làm mình thừa."
@@ -42,7 +44,7 @@ sources:
     url: "https://review.firstround.com/so-you-want-to-hire-a-forward-deployed-engineer/"
 ---
 
-[Bài trước]({{ '/tuong-lai-phan-mem/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}) trả lời câu hỏi FDE là gì và vì sao các công ty AI tranh nhau tuyển. Bài này hỏi một câu thực tế hơn: một FDE làm gì từ thứ Hai đến thứ Sáu, và một dự án của họ bắt đầu, kéo dài, kết thúc ra sao. First Round Review từng khuyên người đi phỏng vấn FDE hỏi ngay "một tuần điển hình trông thế nào", vì câu trả lời mơ hồ là dấu hiệu vai trò chưa rõ. Bài này gom những câu trả lời cụ thể nhất mà mình tìm được.
+[Bài trước]({{ '/future/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}) trả lời câu hỏi FDE là gì và vì sao các công ty AI tranh nhau tuyển. Bài này hỏi một câu thực tế hơn: một FDE làm gì từ thứ Hai đến thứ Sáu, và một dự án của họ bắt đầu, kéo dài, kết thúc ra sao. First Round Review từng khuyên người đi phỏng vấn FDE hỏi ngay "một tuần điển hình trông thế nào", vì câu trả lời mơ hồ là dấu hiệu vai trò chưa rõ. Bài này gom những câu trả lời cụ thể nhất mà mình tìm được.
 
 Một lưu ý trước khi đọc: gần như mọi mô tả dưới đây đến từ chính các công ty tuyển FDE (qua phỏng vấn trên The Pragmatic Engineer, các buổi thảo luận do Insight Partners tổ chức) hoặc từ một FDE kể về công việc của mình. Đó là bức tranh các công ty *muốn* vẽ về quy trình của họ. Ở cuối bài có cả những tiếng nói hoài nghi.
 

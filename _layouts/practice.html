@@ -5,7 +5,7 @@ layout: default
 {% assign minutes = words | divided_by: 220 | plus: 1 %}
 <article class="post practice">
   <header class="post-head">
-    <p class="label"><a href="{{ '/thuc-chien-ai/' | relative_url }}">{{ site.thucchien_title }}</a></p>
+    <p class="label"><a href="{{ '/ai-coding/' | relative_url }}">{{ site.thucchien_title }}</a></p>
     <h1>{{ page.title }}</h1>
     {% if page.summary %}<p class="deck">{{ page.summary }}</p>{% endif %}
     <dl class="meta">
@@ -50,5 +50,5 @@ layout: default
   </nav>
   {% endif %}
 
-  <p class="back"><a href="{{ '/thuc-chien-ai/' | relative_url }}">← Tất cả bài trong {{ site.thucchien_title }}</a></p>
+  <p class="back"><a href="{{ '/ai-coding/' | relative_url }}">← Tất cả bài trong {{ site.thucchien_title }}</a></p>
 </article>

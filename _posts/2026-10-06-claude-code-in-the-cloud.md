@@ -2,7 +2,7 @@
 title: "Claude Code trên cloud: cẩm nang thực địa về cloud session"
 original_title: "Claude Code in the cloud: a field guide to cloud sessions"
 author: "Addy Osmani"
-category: playbooks
+category: guides
 date: 2026-10-06 09:00:00 +0700
 original_read_time: "18 phút"
 source_url: "https://claude.dev/blog/claude-code-in-the-cloud/"

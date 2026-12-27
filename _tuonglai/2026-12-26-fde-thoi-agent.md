@@ -1,6 +1,8 @@
 ---
 title: "FDE thời agent: khi thứ bàn giao cho khách là MCP server, skill và bộ eval"
 date: 2026-12-26 07:00:00 +0700
+redirect_from:
+  - /tuong-lai-phan-mem/fde-thoi-agent/
 series: "FDE"
 topic: "Công cụ và kỹ năng"
 summary: "Bài thứ tư của loạt FDE nhìn vào chính sản phẩm mà một FDE làm ra khi khách mua agent AI: MCP server nối agent vào hệ thống cũ, skill đóng gói quy trình của khách, bộ eval làm thước đo, và lớp quan sát để agent vẫn chạy đúng sau khi FDE rời đi."
@@ -47,7 +49,7 @@ sources:
     url: "https://thenewstack.io/forward-deployed-engineers-ai/"
 ---
 
-Ba bài trước của loạt này nói về [FDE là gì]({{ '/tuong-lai-phan-mem/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}), [một dự án FDE diễn ra thế nào]({{ '/tuong-lai-phan-mem/mot-du-an-fde-dien-ra-the-nao/' | relative_url }}) và [đường vào nghề]({{ '/tuong-lai-phan-mem/duong-vao-nghe-fde/' | relative_url }}). Bài này hỏi một câu cụ thể hơn: khi khách hàng mua một agent AI, thì cuối dự án FDE thực sự **bàn giao cái gì**?
+Ba bài trước của loạt này nói về [FDE là gì]({{ '/future/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}), [một dự án FDE diễn ra thế nào]({{ '/future/mot-du-an-fde-dien-ra-the-nao/' | relative_url }}) và [đường vào nghề]({{ '/future/duong-vao-nghe-fde/' | relative_url }}). Bài này hỏi một câu cụ thể hơn: khi khách hàng mua một agent AI, thì cuối dự án FDE thực sự **bàn giao cái gì**?
 
 Ở Palantir thời đầu, câu trả lời là connector, giao diện, backend viết riêng cho từng khách. Với các công ty AI bây giờ, danh sách đã khác. Tin tuyển Forward Deployed Engineer (Applied AI) của Anthropic ghi thẳng: FDE giao các "technical artifact" gồm **MCP server, sub-agent và agent skill**, dùng trong quy trình chạy thật của khách. Aaron Levie (CEO Box), được Gergely Orosz dẫn lại trên The Pragmatic Engineer (5/2026), nói ứng viên FDE giỏi nhất cần thông thạo "coding agents, MCP, CLIs, Skills". Kabir Sial (CIO, 8/2026) mô tả kiểu FDE phổ biến nhất hiện nay là người cấu hình nền tảng, nhưng "giờ thì build prototype, cấu hình eval và build MCP".
 

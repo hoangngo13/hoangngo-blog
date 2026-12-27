@@ -2,7 +2,7 @@
 title: "Tự động hoá thiết kế eval và hillclimbing với Claude"
 original_title: "Automating eval design and hillclimbing with Claude"
 author: "Lance Martin"
-category: playbooks
+category: agents
 date: 2026-09-28 10:00:00 +0700
 original_read_time: "12 phút"
 source_url: "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"

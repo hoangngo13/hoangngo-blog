@@ -1,4 +1,4 @@
-# Nguồn cho loạt bài FDE (mục Tương Lai Phần Mềm)
+# Nguồn cho loạt bài FDE (mục Future)
 
 Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Thư mục `notes/` không được build lên site.
 Đánh dấu ★ = nguồn mạnh nhất để viết tiếp.

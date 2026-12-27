@@ -1,6 +1,8 @@
 ---
 title: "FDE là gì, và vì sao các công ty AI đang tranh nhau tuyển họ"
 date: 2026-12-23 18:00:00 +0700
+redirect_from:
+  - /tuong-lai-phan-mem/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/
 series: "FDE"
 topic: "Vai trò mới"
 summary: "Forward Deployed Engineer (FDE) là kỹ sư ngồi cạnh khách hàng và viết code chạy thật trong hệ thống của họ. Bài này tổng hợp nguồn gốc ở Palantir, lý do OpenAI, Anthropic và các startup AI đổ xô tuyển, hai kiểu FDE rất khác nhau, mặt trái của nghề, và điều nó nói về tương lai ngành phần mềm."

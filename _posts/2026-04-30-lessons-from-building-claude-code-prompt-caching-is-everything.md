@@ -2,7 +2,7 @@
 title: "Bài học từ việc xây Claude Code: Prompt caching là tất cả"
 original_title: "Lessons from building Claude Code: Prompt caching is everything"
 author: "Thariq Shihipar"
-category: engineering
+category: agents
 date: 2026-04-30 09:00:00 +0700
 original_read_time: "6 phút"
 source_url: "https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/"

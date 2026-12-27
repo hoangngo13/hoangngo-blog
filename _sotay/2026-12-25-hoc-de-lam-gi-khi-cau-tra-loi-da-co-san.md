@@ -1,6 +1,8 @@
 ---
 title: "Học để làm gì, khi câu trả lời đã có sẵn?"
 date: 2026-12-25 06:30:00 +0700
+redirect_from:
+  - /ai-tu-su/hoc-de-lam-gi-khi-cau-tra-loi-da-co-san/
 topic: "Học tập"
 summary: "Khi gần như mọi câu hỏi đều có thể hỏi máy, việc tự học còn đáng công không? Mình nghĩ là có, nhưng vì những lý do khác với trước: học để nhận ra câu trả lời sai, để có chỗ cho ý mới bám vào, và để giữ lại phần vật lộn mà chính nó là lúc hiểu ra."
 ---

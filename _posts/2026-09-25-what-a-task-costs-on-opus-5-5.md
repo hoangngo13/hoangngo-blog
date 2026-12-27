@@ -2,7 +2,7 @@
 title: "Một task tốn bao nhiêu trên Opus 5.5"
 original_title: "What a task costs on Opus 5.5"
 author: "Addy Osmani"
-category: playbooks
+category: models
 date: 2026-09-25 09:00:00 +0700
 original_read_time: "21 phút"
 source_url: "https://claude.dev/blog/what-a-task-costs-on-opus-5-5/"

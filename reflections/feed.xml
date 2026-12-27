@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /reflections/feed.xml
+---
+{% include sotay-feed.xml %}

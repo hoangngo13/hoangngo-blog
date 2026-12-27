@@ -2,4 +2,4 @@
 layout: null
 permalink: /ai-tu-su/feed.xml
 ---
-{% include sotay-feed.xml %}
+{% comment %}Địa chỉ RSS cũ, giữ để người đã đăng ký vẫn nhận bài. Nội dung giống /reflections/feed.xml.{% endcomment %}{% include sotay-feed.xml %}

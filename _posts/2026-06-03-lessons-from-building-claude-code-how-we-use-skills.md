@@ -2,7 +2,7 @@
 title: "Bài học từ việc xây Claude Code: Chúng tôi dùng skills thế nào"
 original_title: "Lessons from building Claude Code: How we use skills"
 author: "Thariq Shihipar"
-category: skills
+category: guides
 date: 2026-06-03 09:00:00 +0700
 original_read_time: "11 phút"
 source_url: "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"

@@ -2,7 +2,7 @@
 title: "Bắt đầu với Claude Code mods"
 original_title: "Getting started with Claude Code mods"
 author: "Addy Osmani"
-category: tutorials
+category: guides
 date: 2026-10-01 09:00:00 +0700
 original_read_time: "11 phút"
 source_url: "https://claude.dev/blog/getting-started-with-claude-code-mods/"

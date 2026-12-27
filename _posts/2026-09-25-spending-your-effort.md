@@ -2,7 +2,7 @@
 title: "Dùng Claude Code: Tiêu \"effort\" sao cho đúng"
 original_title: "Using Claude Code: Spending your effort"
 author: "Thariq Shihipar"
-category: engineering
+category: models
 date: 2026-09-25 10:00:00 +0700
 original_read_time: "8 phút"
 source_url: "https://claude.dev/blog/spending-your-effort/"

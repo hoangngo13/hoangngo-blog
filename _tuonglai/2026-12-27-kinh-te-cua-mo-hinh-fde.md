@@ -1,6 +1,8 @@
 ---
 title: "Kinh tế của mô hình FDE: đổi biên lợi nhuận lấy hào phòng thủ, và khi nào phép tính đó sai"
 date: 2026-12-27 07:00:00 +0700
+redirect_from:
+  - /tuong-lai-phan-mem/kinh-te-cua-mo-hinh-fde/
 series: "FDE"
 topic: "Kinh tế"
 summary: "Bài này của loạt FDE nhìn vào phép tính tiền bạc đằng sau việc gửi kỹ sư đến ngồi cạnh khách: lập luận 'đổi margin lấy moat' của các quỹ đầu tư, cách các công ty đang tính giá cho FDE, những ví dụ Palantir, Salesforce, Looker, và các cảnh báo rằng mô hình này dễ biến công ty phần mềm thành công ty tư vấn."
@@ -57,7 +59,7 @@ sources:
     url: "https://www.insightpartners.com/ideas/scaling-fde-bench/"
 ---
 
-Các bài trước của loạt này nói về [FDE là gì]({{ '/tuong-lai-phan-mem/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}), [một dự án FDE diễn ra thế nào]({{ '/tuong-lai-phan-mem/mot-du-an-fde-dien-ra-the-nao/' | relative_url }}) và [đường vào nghề]({{ '/tuong-lai-phan-mem/duong-vao-nghe-fde/' | relative_url }}). Bài này đổi góc nhìn sang phía người cầm sổ sách: gửi một kỹ sư giỏi đến ngồi nhiều tuần ở chỗ khách là việc rất tốn tiền. Vậy phép tính nào khiến các công ty AI vẫn làm, và phép tính đó sai khi nào?
+Các bài trước của loạt này nói về [FDE là gì]({{ '/future/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}), [một dự án FDE diễn ra thế nào]({{ '/future/mot-du-an-fde-dien-ra-the-nao/' | relative_url }}) và [đường vào nghề]({{ '/future/duong-vao-nghe-fde/' | relative_url }}). Bài này đổi góc nhìn sang phía người cầm sổ sách: gửi một kỹ sư giỏi đến ngồi nhiều tuần ở chỗ khách là việc rất tốn tiền. Vậy phép tính nào khiến các công ty AI vẫn làm, và phép tính đó sai khi nào?
 
 Câu hỏi này quan trọng hơn vẻ ngoài của nó. Ngành phần mềm mấy chục năm qua được định giá cao chính vì một tính chất: viết một lần, bán nhiều lần, chi phí gần như không tăng theo số khách. FDE đi ngược lại tính chất đó. Nếu mô hình này thành phổ biến, nó thay đổi cả cách người ta nghĩ về "công ty phần mềm là gì".
 

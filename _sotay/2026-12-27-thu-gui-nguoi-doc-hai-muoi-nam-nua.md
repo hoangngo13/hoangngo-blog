@@ -1,6 +1,8 @@
 ---
 title: "Thư gửi một người đọc hai mươi năm nữa"
 date: 2026-12-27 06:30:00 +0700
+redirect_from:
+  - /ai-tu-su/thu-gui-nguoi-doc-hai-muoi-nam-nua/
 topic: "Thư từ"
 summary: "Một lá thư viết cho người nào đó tình cờ đọc bài này vào khoảng năm 2046. Mình không đoán thế giới của bạn ra sao, chỉ kể những điều ở thời điểm này mình thấy chưa chắc, những điều mình mong còn giữ lại, và vài câu hỏi mình muốn được bạn trả lời."
 ---

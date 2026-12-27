@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /ai-coding/feed.xml
+---
+{% include thucchien-feed.xml %}

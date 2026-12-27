@@ -2,7 +2,7 @@
 title: "Gỡ trói cho agent harness"
 original_title: "Unhobbling agent harnesses"
 author: "Lance Martin"
-category: playbooks
+category: agents
 date: 2026-12-08 09:00:00 +0700
 original_read_time: "8 phút"
 source_url: "https://claude.dev/blog/unhobbling-agent-harnesses/"

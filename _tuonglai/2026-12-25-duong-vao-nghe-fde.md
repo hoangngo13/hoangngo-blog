@@ -1,6 +1,8 @@
 ---
 title: "Đường vào nghề FDE: ai được tuyển, phỏng vấn ra sao, và có nên đi đường này không"
 date: 2026-12-25 07:00:00 +0700
+redirect_from:
+  - /tuong-lai-phan-mem/duong-vao-nghe-fde/
 series: "FDE"
 topic: "Nghề nghiệp"
 summary: "Bài thứ ba của loạt FDE nhìn từ phía người muốn vào nghề: các công ty tuyển FDE từ những nguồn nào, họ tìm tố chất gì, buổi phỏng vấn khác phỏng vấn kỹ sư thường ở đâu, lương và lộ trình sau đó ra sao, và những câu nên tự hỏi trước khi nhận việc."
@@ -37,7 +39,7 @@ sources:
     url: "https://jobs.lever.co/palantir/7ea66860-ae93-4139-9388-b7284cb33f37"
 ---
 
-[Bài đầu]({{ '/tuong-lai-phan-mem/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}) của loạt này giải thích FDE là gì, [bài thứ hai]({{ '/tuong-lai-phan-mem/mot-du-an-fde-dien-ra-the-nao/' | relative_url }}) kể một dự án FDE đi từ tuần đầu đến lúc rút lui. Bài này đổi góc nhìn sang người đứng ngoài cửa: nếu bạn là một kỹ sư (hoặc sắp là kỹ sư) và thấy nghề này hấp dẫn, thì các công ty đang tìm ai, họ thử bạn bằng cách nào, và đi đường này rồi sẽ dẫn tới đâu.
+[Bài đầu]({{ '/future/fde-la-gi-va-vi-sao-cac-cong-ty-ai-can-ho/' | relative_url }}) của loạt này giải thích FDE là gì, [bài thứ hai]({{ '/future/mot-du-an-fde-dien-ra-the-nao/' | relative_url }}) kể một dự án FDE đi từ tuần đầu đến lúc rút lui. Bài này đổi góc nhìn sang người đứng ngoài cửa: nếu bạn là một kỹ sư (hoặc sắp là kỹ sư) và thấy nghề này hấp dẫn, thì các công ty đang tìm ai, họ thử bạn bằng cách nào, và đi đường này rồi sẽ dẫn tới đâu.
 
 Một lưu ý giống bài trước: phần lớn chất liệu dưới đây đến từ người *tuyển* FDE (lãnh đạo các công ty trong các buổi thảo luận của Insight Partners và First Round Review, trưởng nhóm FDE của Ramp trên The Pragmatic Engineer). Đó là điều họ nói họ tìm kiếm. Ở cuối có cả góc nhìn của những kỹ sư đã vào nghề rồi thất vọng.
 

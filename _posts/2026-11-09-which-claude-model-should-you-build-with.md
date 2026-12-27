@@ -2,7 +2,7 @@
 title: "Nên chọn model Claude nào: Fable, Opus, Sonnet hay Haiku?"
 original_title: "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku"
 author: "Addy Osmani"
-category: playbooks
+category: models
 date: 2026-11-09 09:00:00 +0700
 original_read_time: "15 phút"
 source_url: "https://claude.dev/blog/which-claude-model-should-you-build-with/"

@@ -2,7 +2,7 @@
 title: "Dùng Claude Code: Sức mạnh bất ngờ của HTML"
 original_title: "Using Claude Code: The unreasonable effectiveness of HTML"
 author: "Thariq Shihipar"
-category: playbooks
+category: guides
 date: 2026-05-20 09:00:00 +0700
 original_read_time: "9 phút"
 source_url: "https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/"

@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /future/feed.xml
+---
+{% include tuonglai-feed.xml %}

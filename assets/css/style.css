@@ -123,7 +123,7 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
 .related { margin: 56px 0; }
 .related .post-list { margin-top: 12px; }
 
-/* AI Tự Sự (collection sotay) */
+/* Reflections (collection sotay) */
 .hero.sotay h1 { font-family: var(--sans); letter-spacing: -.035em; }
 .nav a.active { color: var(--accent-ink); }
 .post-head .label a { text-decoration: none; color: var(--accent-ink); }
@@ -155,12 +155,12 @@ kbd { font: 600 11px var(--mono); border: 1px solid var(--line); border-bottom-w
   .search kbd { display: none; }
 }
 
-/* Tương Lai Phần Mềm (collection tuonglai) */
+/* Future (collection tuonglai) */
 .source-box.sources { word-break: normal; }
 .source-box.sources ol { margin: 10px 0 0; padding-left: 22px; }
 .source-box.sources li { margin: 6px 0; line-height: 1.5; }
 
-/* Thực Chiến AI Coding (collection thucchien): menu có thêm mục nên được xuống dòng */
+/* AI Coding (collection thucchien): menu có thêm mục nên được xuống dòng */
 @media (min-width: 681px) {
   .header-inner { height: auto; min-height: 60px; padding-top: 10px; padding-bottom: 10px; }
   .nav { flex-wrap: wrap; justify-content: flex-end; gap: 8px 18px; }

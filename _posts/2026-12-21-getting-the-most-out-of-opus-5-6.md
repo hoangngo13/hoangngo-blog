@@ -2,7 +2,7 @@
 title: "Khai thác tối đa Opus 5.6"
 original_title: "Getting the most out of Opus 5.6"
 author: "Addy Osmani"
-category: playbooks
+category: models
 date: 2026-12-21 09:00:00 +0700
 original_read_time: "16 phút"
 source_url: "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"

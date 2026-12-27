@@ -2,7 +2,7 @@
 title: "Nghĩ lại về best practice khi dùng Claude Code"
 original_title: "Rethinking Claude Code best practices"
 author: "Lydia Hallie"
-category: playbooks
+category: guides
 date: 2026-12-16 09:00:00 +0700
 original_read_time: "38 phút"
 source_url: "https://claude.dev/blog/rethinking-claude-code-best-practices/"

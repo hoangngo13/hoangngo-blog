@@ -2,7 +2,7 @@
 title: "Hướng dẫn thực tế để ship code với Claude Code"
 original_title: "A practical guide to shipping with Claude Code"
 author: "Addy Osmani"
-category: playbooks
+category: guides
 date: 2026-11-24 09:00:00 +0700
 original_read_time: "16 phút"
 source_url: "https://claude.dev/blog/the-work-after-you-open-a-pr/"

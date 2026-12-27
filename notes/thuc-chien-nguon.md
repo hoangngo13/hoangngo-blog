@@ -1,6 +1,6 @@
-# Nguồn cho mục Thực Chiến AI Coding
+# Nguồn cho mục AI Coding
 
-Thư mục `notes/` không được build lên site. Cách chọn nguồn: xem mục "Thực Chiến AI Coding" trong `CLAUDE.md`.
+Thư mục `notes/` không được build lên site. Cách chọn nguồn: xem mục "AI Coding" trong `CLAUDE.md`.
 Đánh dấu ★ = nguồn mạnh, đáng viết thành bài riêng.
 
 ## Dùng trong bài 1 (cho-agent-viet-chung-minh-hinh-thuc, đăng 27/12), đọc ngày 2026-12-27

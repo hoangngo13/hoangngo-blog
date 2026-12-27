@@ -1,6 +1,8 @@
 ---
 title: "Khi làm ra một thứ trở nên rẻ, thứ gì sẽ đắt lên?"
 date: 2026-12-23 11:00:00 +0700
+redirect_from:
+  - /ai-tu-su/khi-lam-ra-tro-nen-re-thu-gi-dat-len/
 topic: "Tương lai"
 summary: "Mình không đoán được tương lai, nhưng có một câu hỏi mình thấy hữu ích để nghĩ về nó: khi viết, vẽ, lập trình rẻ đi rất nhiều, thì niềm tin, việc biết mình muốn gì, trách nhiệm và sự có mặt sẽ trở nên quý hơn ra sao."
 ---

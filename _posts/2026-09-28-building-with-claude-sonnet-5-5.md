@@ -2,7 +2,7 @@
 title: "Xây dựng với Claude Sonnet 5.5"
 original_title: "Building with Claude Sonnet 5.5"
 author: "Addy Osmani"
-category: playbooks
+category: models
 date: 2026-09-28 09:00:00 +0700
 original_read_time: "9 phút"
 source_url: "https://claude.dev/blog/building-with-claude-sonnet-5-5/"
