@@ -10,7 +10,7 @@ Trạng thái: `chưa viết` → `chờ duyệt` (đã có bản nháp) → `đ
 
 | Bài | Tên tạm | Chặng | Cần đã đọc | Trạng thái |
 |---|---|---|---|---|
-| 1 | Test xanh hết mà vẫn sai | A | không | chờ duyệt (27/12) |
+| 1 | Test xanh hết mà vẫn sai | A | không | đã đăng (27/12) |
 | 2 | Viết spec: nói cho máy hiểu thế nào là đúng | A | 1 | chưa viết |
 | 3 | Để máy tự nghĩ ra test: property-based testing | A | 2 | chưa viết |
 | 4 | Sáu ký hiệu logic đủ để đọc một spec | A | 2, 3 | chưa viết |
