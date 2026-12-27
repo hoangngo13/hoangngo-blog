@@ -3,8 +3,15 @@
 Thư mục `notes/` không được build lên site. Cách chọn nguồn: xem mục "Thực Chiến AI Coding" trong `CLAUDE.md`.
 Đánh dấu ★ = nguồn mạnh, đáng viết thành bài riêng.
 
-## Đã dùng
-(chưa có bài nào được đăng)
+## Dùng trong bài 1 (cho-agent-viet-chung-minh-hinh-thuc, 27/12, đang chờ duyệt), đọc ngày 2026-12-27
+- ★ Bài gốc chính: Ryan McCue, "I had my coding agents write formal proofs, and they actually found bugs", 02/12/2026. https://ryanmccue.ca/writing/coding-agents-formal-proofs/
+  7 chứng minh TLA+/Lean, bug thật, scratch break, model bị cũ, tests/formal/. Cùng tác giả còn bài về review nhiều model và cho agent tự chạy app để QA, có thể viết sau.
+- ★ Adithya Chandra, "Finding Bugs Early with AI-Assisted Modeling and Simulation", Confluent Developer, 17/12/2026. https://developer.confluent.io/blog/finding-bugs-early-with-ai/
+  Mới dùng phần tầng mạng và cách làm với Claude. Còn nhiều chất liệu: capacity model (CPU broker 88% xuống 50%), dependency model, DST (4 bug unit test bỏ sót).
+- ★ Palina Tolmach, Natalie Klaus, "The proof is in the spec", Runtime Verification, 30/09/2026 (bán dịch vụ kiểm chứng). https://runtimeverification.com/blog/the-proof-is-in-the-spec
+  Phản biện: model không phải code, spec không phải ý định; quy trình 5 giai đoạn.
+- Denis, "Formal Verification and Agentic Coding", NucuLabs, 21/11/2026. https://nuculabs.dev/agents/artificial%20intelligence/agentic%20coding/2026/11/21/formal-verification.html
+  Prompt mẫu, quy tắc AGENTS.md và REVIEW.md.
 
 ## Đã thấy, có thể dùng cho bài sau
 - ★ Alexis Georges, "Building a software factory on our scariest code", LaunchDarkly, 03/08/2026. https://launchdarkly.com/blog/building-a-software-factory-on-our-scariest-code/
@@ -21,6 +28,6 @@ Thư mục `notes/` không được build lên site. Cách chọn nguồn: xem m
 ## Ý tưởng cho các bài tiếp theo
 1. AI factory trên codebase cũ: vì sao "tự động hoàn toàn" là cái bẫy (LaunchDarkly).
 2. Agent loop: khi nào dùng goal, khi nào dùng loop, và điều kiện dừng (Osmani + một nguồn phản biện).
-3. Deterministic simulation testing với agent: kiểm tra code thật thay vì model (Confluent, dùng trong bài đầu).
+3. Deterministic simulation testing với agent: kiểm tra code thật thay vì model (Confluent, bài đầu mới nhắc qua).
 4. Spec trước, code sau: viết invariant bằng lời thường trước khi giao việc cho agent.
 5. Agent review agent: maker-checker và giới hạn của nó.
