@@ -75,6 +75,15 @@ Lập luận của Schmidt đi theo ba bước:
 
 Tóm lại, theo cách nhìn này, FDE không phải chi phí mà là khoản đầu tư: tiền bỏ ra hôm nay để công ty trở thành nơi dữ liệu và quy trình của khách đi qua, và từ đó khó bị thay thế.
 
+- {: style="--v:63.2"} ServiceNow, lúc IPO **63,2%**
+- {: style="--v:79"} ServiceNow, năm 2024 **79%**
+- {: style="--v:54.1"} Workday, lúc IPO **54,1%**
+- {: style="--v:75"} Workday, năm 2024 **75%**
+{: .bars style="--max:100"}
+
+Hình 1. Biên lợi nhuận gộp lúc IPO và năm 2024. Nguồn: Joe Schmidt, a16z, 04/06/2025.
+{: .caption}
+
 ## Palantir: bằng chứng hay ngoại lệ?
 
 Ai ủng hộ FDE cũng nhắc Palantir. Bài của Lak Ananth (N47, 9/2025) ghi rằng Palantir giữ được biên lợi nhuận gộp trên 80% dù triển khai thực địa rất nhiều. Bài của Adam Spatacco trên The Motley Fool (10/2026) dẫn kết quả quý 2 của Palantir: doanh thu 1,94 tỷ USD, tăng 93% so với cùng kỳ; biên lợi nhuận hoạt động điều chỉnh 62%; 220 hợp đồng từ 1 triệu USD trở lên trong quý. Spatacco lập luận rằng công ty tư vấn kiếm tiền từ giờ làm của nhân viên nên margin thấp, còn Palantir triển khai cùng một nền tảng phần mềm cho nhiều khách nên chi phí không tăng theo doanh thu. FDE ở đây là cách đưa phần mềm vào, không phải sản phẩm bán ra.
@@ -110,6 +119,15 @@ Báo cáo *The FDE Advantage* của ICONIQ (2026), dựa trên khảo sát các 
 
 Ba ví dụ ICONIQ đưa ra cho thấy khoảng cách rất lớn: một công ty AI giai đoạn đầu bán hợp đồng năm 40 đến 45 nghìn USD kèm một tuần hỗ trợ FDE; một công ty AI doanh nghiệp đã niêm yết tính 500 nghìn USD cho một dự án thử sáu tháng và chỉ nhận việc nếu chứng minh được tác động tài chính gấp 10 lần; một công ty hạ tầng niêm yết tính theo giờ, tới 10 nghìn USD một ngày cho FDE. ICONIQ cũng nói các công ty thường không tách được bao nhiêu phần của một hợp đồng là nhờ FDE.
 
+| Công ty | Cách tính tiền | Điều đi kèm |
+|---|---|---|
+| AI, giai đoạn đầu | Hợp đồng năm 40 đến 45 nghìn USD | Một tuần hỗ trợ FDE |
+| AI doanh nghiệp, đã niêm yết | 500 nghìn USD cho dự án thử sáu tháng | Chỉ nhận khi chứng minh được tác động tài chính gấp 10 lần |
+| Hạ tầng, đã niêm yết | Theo giờ, tới 10 nghìn USD một ngày cho FDE | Không nêu |
+
+Bảng 1. Ba cách tính tiền cho FDE. Nguồn: ICONIQ, *The FDE Advantage*, 2026.
+{: .caption}
+
 Cách tính giá kéo theo cách trả lương. Cũng theo ICONIQ, 65% FDE có phần lương biến đổi, tỷ lệ trung bình 73/27 giữa lương cứng và biến đổi, thường gắn với việc khách gia hạn. Bài của Insight Partners (7/2026) lại khuyên nghiêng về lương cứng, vì thưởng ngắn hạn nặng sẽ phạt kỹ sư vì những chậm trễ của khách mà họ không kiểm soát được.
 
 ## Looker: khi phép tính được làm trước
@@ -135,6 +153,15 @@ Thomas Otter (12/2025), một nhà đầu tư, nói thẳng hơn: nếu FDE đư
 - Andrusko: đặt giới hạn thời gian (ví dụ 90 ngày đến production), giới hạn số kỹ sư trên mỗi 1 triệu USD doanh thu định kỳ của một khách, và mỗi quý gom code viết riêng thành template hay cấu hình.
 - Ananth: theo dõi tỷ lệ cải tiến ở thực địa được đưa vào sản phẩm lõi, và cảnh giác khi số FDE tăng tuyến tính theo số khách.
 - Marcello Pedersen ở Databricks (Insight Partners): mục tiêu là "tự làm mình hết việc", bằng cách nâng năng lực đội của khách và đưa phần việc mới ở thực địa vào nền tảng.
+
+1. **Làm ở chỗ khách** Có giới hạn thời gian, ví dụ 90 ngày đến production.
+2. **Gom code riêng** Mỗi quý chuyển thành template hay cấu hình.
+3. **Đưa vào sản phẩm lõi** Theo dõi tỷ lệ cải tiến thực địa được đưa vào.
+4. **Khách sau nhẹ hơn** Mỗi khách mới cần ít công sức FDE hơn khách trước.
+{: .flow .loop}
+
+Hình 2. Vòng lặp khiến FDE thành khoản đầu tư. Nhận định của người viết, ghép từ gợi ý của Andrusko, Ananth và Pedersen.
+{: .caption}
 
 Nhận định riêng của mình: nếu số FDE phải tăng cùng tốc độ với số khách, thì đó là công ty dịch vụ, dù tên nghề nghe hấp dẫn đến đâu. Còn nếu mỗi khách mới cần ít công sức hơn khách trước, thì FDE đúng là khoản đầu tư. Với người làm nghề, điều này cũng là một tín hiệu: nơi đáng làm là nơi công việc của bạn trở thành sản phẩm, vì đó cũng là nơi vai trò của bạn được coi trọng lâu dài.
 
