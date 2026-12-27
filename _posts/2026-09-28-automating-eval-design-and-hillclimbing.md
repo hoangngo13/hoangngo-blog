@@ -53,6 +53,14 @@ Bạn chọn thứ được phép đổi: system prompt, skill, mô tả tool, m
 
 Mỗi vòng, Claude đề xuất **một patch** nhắm vào một nguyên nhân gốc rồi chạy. Patch bị revert nếu train tăng mà test đứng yên (overfit) hoặc một trong hai giảm; chỉ giữ khi cả hai tăng. Chững 2–3 vòng thì Claude phân loại các lỗi train còn lại theo nguyên nhân để tìm bug eval, lỗi harness hay nhiễu. Kết quả cuối là phiên bản tốt nhất trên tập test, kèm khoảng tin cậy so với baseline. Nếu mức tăng nằm trong nhiễu, Claude khuyên **không merge**.
 
+1. **Một patch** Nhắm vào đúng một nguyên nhân gốc.
+2. **Chạy eval** Chấm lại trên cả tập train và tập test.
+3. **Giữ hay revert** Giữ khi train và test cùng tăng, còn lại thì revert.
+{: .flow .loop}
+
+Hình 1. Một vòng của `/claude-api hillclimb`. Khi chững 2–3 vòng, Claude chuyển sang phân loại các lỗi còn lại. Tự vẽ theo mô tả trong bài gốc của Lance Martin.
+{: .caption}
+
 ## Ví dụ
 
 **Giảm chi phí** (benchmark hỗ trợ khách hàng nội bộ, 44 ticket: 30 để tìm kiếm, 14 giữ lại):
@@ -66,6 +74,16 @@ Mỗi vòng, Claude đề xuất **một patch** nhắm vào một nguyên nhân
 | Tập held-out: 90,5% so với 78,6% ban đầu | | ~1/5 chi phí |
 
 **Tăng hiệu năng** (skill `claude-api`, eval sinh từ docs): bắt đầu 66%; thêm 8 tính năng còn thiếu lên 74%; sửa bảng type C# và Java lên 77%; một bước "suy ngẫm" (phân loại lỗi mà không sửa) phát hiện Claude viết dạng API cũ, thêm bảng ánh xạ cũ → mới ở đầu skill lên 80%; các task không bao giờ cải thiện hoá ra do grader sai; cuối cùng ~88%.
+
+- {: style="--v:66"} Ban đầu **66%**
+- {: style="--v:74"} Thêm 8 tính năng còn thiếu **74%**
+- {: style="--v:77"} Sửa bảng type C# và Java **77%**
+- {: style="--v:80"} Thêm bảng ánh xạ API cũ sang mới **80%**
+- {: style="--v:88"} Kết quả cuối **~88%**
+{: .bars style="--max:100"}
+
+Hình 2. Điểm eval của skill `claude-api` sau từng bước sửa. Nguồn: bài gốc của Lance Martin trên claude.dev, 28/09/2026.
+{: .caption}
 
 ## Bắt đầu
 
