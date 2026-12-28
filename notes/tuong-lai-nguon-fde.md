@@ -65,6 +65,15 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
   Tách margin Salesforce FY2026 (thuê bao ~82,7%, dịch vụ ~-15,8%), bên mua chuẩn hoá chi phí FDE, OpenAI mua Tomoro (~150 FDE, 11/05/2026).
 - Dùng lại: a16z Schmidt 2025 (margin ServiceNow/Workday), First Round (Looker, Ironclad), Otter (SAP), Insight Partners bench (Databricks, lương).
 
+## Dùng trong bài 6 (fde-nhin-tu-phia-khach-hang), đọc ngày 2026-12-28
+- ★ Stephanie Overby, "The boundaries CIOs need before vendor engineers move in", InformationWeek, 25/11/2026. https://www.informationweek.com/it-strategy/the-boundaries-cios-need-before-vendor-engineers-move-in
+  Chia quyền sở hữu, residual knowledge, khảo sát IDC 838 tổ chức, 21% hợp đồng tính theo kết quả, ví dụ William Grant & Sons và Eight Group.
+- ★ Evan Schuman, "AI vendor FDEs: Key considerations and concerns", Computerworld, 11/06/2026. https://www.computerworld.com/article/4180088/ai-vendor-fdes-key-considerations-and-concerns.html
+  Bảng so sánh các lựa chọn (Acceligence), ước tính 20/80 chi phí triển khai và vận hành (Kim, Solidroad), rủi ro NDA không bao quy trình.
+- Ashutosh Sharma, "Forward-Deployed Engineers Are The Training Wheels For AI Reinvention", Forrester, 30/07/2026. https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/
+  FDE là bánh xe phụ, 3 loại bên cung cấp FDE, ví dụ Uber tự xây đội trong nhà.
+- Dùng lại: Gartner 29/09/2026, Insight Partners phần 1.
+
 ## Chưa đọc kỹ, có thể dùng cho bài sau
 - The Pragmatic Engineer, "The Pulse: Forward deployed engineering heats up again". https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
 - CRV, "Forward deployed engineer". https://www.crv.com/content/forward-deployed-engineer
@@ -80,4 +89,4 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 3. ~~Kinh tế của mô hình FDE: services-led growth và phản biện~~ (đã viết thành bài 5, slug kinh-te-cua-mo-hinh-fde, ngày 27/12).
 4. ~~FDE thời agent: MCP, skill, eval là "vật liệu" mới~~ (đã viết thành bài 4, slug fde-thoi-agent, ngày 26/12).
 5. FDE như product discovery và vai trò platform (Cagan + Insight Partners).
-7. FDE nhìn từ phía khách hàng: mua thế nào, ký gì, rút lui ra sao (Gartner + Insight Partners phần 1).
+7. ~~FDE nhìn từ phía khách hàng: mua thế nào, ký gì, rút lui ra sao~~ (đã viết thành bài 6, slug fde-nhin-tu-phia-khach-hang, ngày 28/12).
