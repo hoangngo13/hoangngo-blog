@@ -74,6 +74,16 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
   FDE là bánh xe phụ, 3 loại bên cung cấp FDE, ví dụ Uber tự xây đội trong nhà.
 - Dùng lại: Gartner 29/09/2026, Insight Partners phần 1.
 
+## Dùng trong bài 29/12 (bac-thang-dau-tien-cua-nghe-phan-mem, ngoài loạt FDE), đọc ngày 2026-12-29
+- ★ Brynjolfsson, Chandar, Chen, "Canaries in the Coal Mine?", Stanford Digital Economy Lab, trang tóm tắt bản sửa đổi 12/08/2026. https://digitaleconomy.stanford.edu/news/canariesaug26/
+  Sáu kết luận, 15% → 19%, tri thức mã hoá được và tri thức ngầm, các giới hạn tác giả tự nêu.
+- Cùng nhóm tác giả, "Canaries, Interest Rates, and Timing", 09/02/2026. https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers
+- ★ SignalFire, "State of Talent Report - 2026", 22/06/2026. https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026
+  Tuyển entry-level -65% và -76% so với 2019, thay đổi theo chức năng, tỉ trọng FDE +30%.
+- Gwendolyn Rak, IEEE Spectrum, 25/12/2025. https://spectrum.ieee.org/ai-effect-entry-level-jobs
+- Mike Loukides, O'Reilly Radar, 25/08/2025. https://www.oreilly.com/radar/firing-junior-developers-is-indeed-the-dumbest-thing/
+- Addy Osmani, Elevate, 10/05/2025. https://addyo.substack.com/p/ai-wont-kill-junior-devs-but-your
+
 ## Chưa đọc kỹ, có thể dùng cho bài sau
 - The Pragmatic Engineer, "The Pulse: Forward deployed engineering heats up again". https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
 - CRV, "Forward deployed engineer". https://www.crv.com/content/forward-deployed-engineer
@@ -90,3 +100,4 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 4. ~~FDE thời agent: MCP, skill, eval là "vật liệu" mới~~ (đã viết thành bài 4, slug fde-thoi-agent, ngày 26/12).
 5. FDE như product discovery và vai trò platform (Cagan + Insight Partners).
 7. ~~FDE nhìn từ phía khách hàng: mua thế nào, ký gì, rút lui ra sao~~ (đã viết thành bài 6, slug fde-nhin-tu-phia-khach-hang, ngày 28/12).
+8. ~~Ngoài loạt FDE: người mới vào nghề phần mềm thời AI~~ (đã viết, slug bac-thang-dau-tien-cua-nghe-phan-mem, ngày 29/12).
