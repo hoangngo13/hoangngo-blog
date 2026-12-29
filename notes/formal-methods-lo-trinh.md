@@ -12,7 +12,7 @@ Trạng thái: `chưa viết` → `chờ duyệt` (đã có bản nháp) → `đ
 |---|---|---|---|---|
 | 1 | Test xanh hết mà vẫn sai | A | không | đã đăng (27/12) |
 | 2 | Viết spec: nói cho máy hiểu thế nào là đúng | A | 1 | đã đăng (28/12) |
-| 3 | Để máy tự nghĩ ra test: property-based testing | A | 2 | chưa viết |
+| 3 | Để máy tự nghĩ ra test: property-based testing | A | 2 | đã đăng (29/12) |
 | 4 | Sáu ký hiệu logic đủ để đọc một spec | A | 2, 3 | chưa viết |
 | 5 | Hệ thống là các trạng thái và bước chuyển | B | 4 | chưa viết |
 | 6 | Tự viết một model checker 30 dòng | B | 5 | chưa viết |
