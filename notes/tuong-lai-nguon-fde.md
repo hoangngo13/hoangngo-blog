@@ -84,6 +84,16 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 - Mike Loukides, O'Reilly Radar, 25/08/2025. https://www.oreilly.com/radar/firing-junior-developers-is-indeed-the-dumbest-thing/
 - Addy Osmani, Elevate, 10/05/2025. https://addyo.substack.com/p/ai-wont-kill-junior-devs-but-your
 
+## Dùng trong bài 30/12 (viet-code-nhanh-hon-giao-phan-mem-co-nhanh-hon, ngoài loạt FDE), đọc ngày 2026-12-30
+- ★ Demirer, Musolff, Yang, "Writing Code vs. Shipping Code", bản thảo 27/05/2026. https://demirermert.github.io/Papers/Demirer_Writing_vs_shipping_code.pdf
+  Hơn 100.000 lập trình viên GitHub, commit cộng dồn +40/140/180%, release khoảng +30%, mắt xích yếu, bốn chợ ứng dụng.
+- ★ METR, thí nghiệm RCT 10/07/2025 (chậm hơn 19%). https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+- ★ METR, cập nhật thiết kế thí nghiệm 24/02/2026. https://metr.org/blog/2026-02-24-uplift-update/
+- Cui, Demirer và cộng sự, ba thí nghiệm thực địa với Copilot, 02/2025 (+26,08% PR). https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf
+- Ryan J. Salva, DORA 2025, Google Blog, 23/09/2025. https://blog.google/technology/developers/dora-report-2025/
+- Beth Pariseau, TechTarget, 23/09/2025 (bảy năng lực, số liệu DORA 2024). https://www.techtarget.com/searchsoftwarequality/news/366631712/Google-DORA-Software-delivery-caught-up-to-AI-coding-tools
+- Faros AI, "The AI Productivity Paradox Report 2025", 23/07/2025 (nhà cung cấp). https://www.faros.ai/blog/ai-productivity-paradox-report-2025
+
 ## Chưa đọc kỹ, có thể dùng cho bài sau
 - The Pragmatic Engineer, "The Pulse: Forward deployed engineering heats up again". https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
 - CRV, "Forward deployed engineer". https://www.crv.com/content/forward-deployed-engineer
@@ -101,3 +111,4 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 5. FDE như product discovery và vai trò platform (Cagan + Insight Partners).
 7. ~~FDE nhìn từ phía khách hàng: mua thế nào, ký gì, rút lui ra sao~~ (đã viết thành bài 6, slug fde-nhin-tu-phia-khach-hang, ngày 28/12).
 8. ~~Ngoài loạt FDE: người mới vào nghề phần mềm thời AI~~ (đã viết, slug bac-thang-dau-tien-cua-nghe-phan-mem, ngày 29/12).
+9. ~~Ngoài loạt FDE: viết code nhanh hơn, giao phần mềm có nhanh hơn không~~ (đã viết, slug viet-code-nhanh-hon-giao-phan-mem-co-nhanh-hon, ngày 30/12).
