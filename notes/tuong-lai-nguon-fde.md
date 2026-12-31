@@ -94,6 +94,16 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 - Beth Pariseau, TechTarget, 23/09/2025 (bảy năng lực, số liệu DORA 2024). https://www.techtarget.com/searchsoftwarequality/news/366631712/Google-DORA-Software-delivery-caught-up-to-AI-coding-tools
 - Faros AI, "The AI Productivity Paradox Report 2025", 23/07/2025 (nhà cung cấp). https://www.faros.ai/blog/ai-productivity-paradox-report-2025
 
+## Dùng trong bài 31/12 (code-ai-viet-nhanh-no-ky-thuat-ai-tra, ngoài loạt FDE), đọc ngày 2026-12-31
+- ★ Yue Liu, David Lo và cộng sự, "Debt Behind the AI Boom", arXiv 2603.28592, bản v3 13/10/2026 (302.579 commit AI, 22,7% vấn đề còn tồn tại, không có nhóm so sánh là người). Số theo công cụ khác bản v2: dùng v3. https://arxiv.org/abs/2603.28592
+- Software Improvement Group, "State of Software 2026", 09/06/2026 (nhà cung cấp; ba hệ thống do AI xây). https://www.softwareimprovementgroup.com/publications/state-of-software-2026/
+- Steve Fenton, The New Stack, 14/09/2026 (số liệu GitClear: trùng lặp +81%). https://thenewstack.io/ai-coding-duplication-rose/
+- David Loker, CodeRabbit, 17/12/2025 (nhà cung cấp; 470 PR, 1,7 lần). https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report
+- Veracode, "2025 GenAI Code Security Report", 30/07/2025 (nhà cung cấp). https://www.veracode.com/genai-code-security-report
+- Veracode, infographic 2026. https://www.veracode.com/wp-content/uploads/2026-GenAI-Report-Infographic.pdf
+- Sonar, "State of Code Developer Survey report 2026" (nhà cung cấp; 1.149 người). https://www.sonarsource.com/state-of-code-developer-survey-report.pdf
+- SD Times, khảo sát LeadDev do CodeRabbit tài trợ, 11/2026 (377 người). https://sdtimes.com/coderabbit-survey-finds-ai-is-producing-code-faster-than-humans-can-validate-it/
+
 ## Chưa đọc kỹ, có thể dùng cho bài sau
 - The Pragmatic Engineer, "The Pulse: Forward deployed engineering heats up again". https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
 - CRV, "Forward deployed engineer". https://www.crv.com/content/forward-deployed-engineer
@@ -112,3 +122,4 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 7. ~~FDE nhìn từ phía khách hàng: mua thế nào, ký gì, rút lui ra sao~~ (đã viết thành bài 6, slug fde-nhin-tu-phia-khach-hang, ngày 28/12).
 8. ~~Ngoài loạt FDE: người mới vào nghề phần mềm thời AI~~ (đã viết, slug bac-thang-dau-tien-cua-nghe-phan-mem, ngày 29/12).
 9. ~~Ngoài loạt FDE: viết code nhanh hơn, giao phần mềm có nhanh hơn không~~ (đã viết, slug viet-code-nhanh-hon-giao-phan-mem-co-nhanh-hon, ngày 30/12).
+10. ~~Ngoài loạt FDE: chất lượng code AI viết và nợ kỹ thuật~~ (đã viết, slug code-ai-viet-nhanh-no-ky-thuat-ai-tra, ngày 31/12).
