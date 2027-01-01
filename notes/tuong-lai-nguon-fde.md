@@ -104,6 +104,13 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 - Sonar, "State of Code Developer Survey report 2026" (nhà cung cấp; 1.149 người). https://www.sonarsource.com/state-of-code-developer-survey-report.pdf
 - SD Times, khảo sát LeadDev do CodeRabbit tài trợ, 11/2026 (377 người). https://sdtimes.com/coderabbit-survey-finds-ai-is-producing-code-faster-than-humans-can-validate-it/
 
+## Dùng trong bài 01/01 (phan-mem-tinh-tien-theo-gi-khi-agent-lam-viec, ngoài loạt FDE), đọc ngày 2027-01-01
+- ★ Eric Maltiel, Josh Sandberg, "AI Pricing: A Reality Check on Effort, Usage, and Outcomes", Bain, 10/08/2026 (khoảng 200 công ty B2B SaaS; 35/55/10%; bốn phần năm bán theo dung lượng). https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/
+- Cùng tác giả, "Per-Seat Software Pricing Isn't Dead, but New Models Are Gaining Steam", Bain, 09/10/2025 (hơn 30 công ty SaaS; 35/65%). https://www.bain.com/insights/per-seat-software-pricing-isnt-dead-but-new-models-are-gaining-steam/
+- ★ Steven Eisenberg, Gianluca Corradi, Prasan Srinivasan, Oliver Wyman, 22/10/2026 (hơn 150 người mua ở Bắc Mỹ; hai câu hỏi khả thi và có lợi). https://www.oliverwyman.com/our-expertise/insights/2026/oct/managing-ai-pricing-transition-beyond-seats.html
+- Keith Kirkpatrick, Futurum, 10/04/2026 (830 người ra quyết định IT; thông cáo). https://futurumgroup.com/press-release/42-9-of-buyers-prefer-consumption-pricing-for-genai-reject-it-for-core-saas/
+- Deloitte, "SaaS meets AI agents", 18/11/2025 (dẫn lại Gartner, Maxio). https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html
+
 ## Chưa đọc kỹ, có thể dùng cho bài sau
 - The Pragmatic Engineer, "The Pulse: Forward deployed engineering heats up again". https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
 - CRV, "Forward deployed engineer". https://www.crv.com/content/forward-deployed-engineer
@@ -123,3 +130,4 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 8. ~~Ngoài loạt FDE: người mới vào nghề phần mềm thời AI~~ (đã viết, slug bac-thang-dau-tien-cua-nghe-phan-mem, ngày 29/12).
 9. ~~Ngoài loạt FDE: viết code nhanh hơn, giao phần mềm có nhanh hơn không~~ (đã viết, slug viet-code-nhanh-hon-giao-phan-mem-co-nhanh-hon, ngày 30/12).
 10. ~~Ngoài loạt FDE: chất lượng code AI viết và nợ kỹ thuật~~ (đã viết, slug code-ai-viet-nhanh-no-ky-thuat-ai-tra, ngày 31/12).
+11. ~~Ngoài loạt FDE: phần mềm tính tiền theo gì khi agent làm việc~~ (đã viết, slug phan-mem-tinh-tien-theo-gi-khi-agent-lam-viec, ngày 01/01).
