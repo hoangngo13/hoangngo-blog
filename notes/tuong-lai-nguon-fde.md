@@ -111,6 +111,19 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 - Keith Kirkpatrick, Futurum, 10/04/2026 (830 người ra quyết định IT; thông cáo). https://futurumgroup.com/press-release/42-9-of-buyers-prefer-consumption-pricing-for-genai-reject-it-for-core-saas/
 - Deloitte, "SaaS meets AI agents", 18/11/2025 (dẫn lại Gartner, Maxio). https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html
 
+## Dùng trong bài 02/01 (ma-nguon-mo-khi-viet-code-re-con-doc-code-dat, ngoài loạt FDE), đọc ngày 2027-01-02
+- ★ Daniel Stenberg, "the end of the curl bug-bounty", 26/01/2026 (87 lỗ hổng, hơn 100.000 USD, tỉ lệ xác nhận từ hơn 15% xuống dưới 5%). https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/
+- ★ Daniel Stenberg, "High-Quality Chaos", 22/04/2026 (slop hết là vấn đề, báo cáo gấp đôi 2025, 15 đến 16% xác nhận). https://daniel.haxx.se/blog/?p=29657
+- ★ LF Research, thông cáo 20/10/2026 (25% PR là slop theo ước tính, 31% ở dự án lớn). https://www.linuxfoundation.org/press/new-lf-research-survey-shows-generative-ai-cuts-open-source-coding-time-in-half-but-25-of-incoming-pull-requests-are-considered-ai-slop
+- Hilary Carter, blog Linux Foundation, 26/10/2026 (chính sách 35/32/23/10%, burnout). Số giảm thời gian viết code lệch với thông cáo (58% và 52%). https://www.linuxfoundation.org/blog/navigating-open-source-software-development-in-the-generative-ai-era-balancing-velocity-and-community-health
+- Mirko Zorz, Help Net Security, 26/10/2026 (cỡ mẫu 234 người). https://helpnetsecurity.com/2026/10/26/linux-foundation-open-source-ai-slop
+- Ashley Wolf, GitHub Blog, "Eternal September", 12/02/2026. https://blog.github.com/open-source/maintainers/welcome-to-the-eternal-september-of-open-source-heres-what-we-plan-to-do-for-maintainers/
+- GitHub Changelog, 13/02/2026 (tắt hoặc giới hạn PR). https://github.blog/changelog/2026-02-13-new-repository-settings-for-configuring-pull-request-access/
+- Camilla Moraes, Ashley Wolf, GitHub Blog, 18/06/2026 (giới hạn PR, 25 lên hơn 90 triệu PR mỗi tháng). https://github.blog/open-source/maintainers/how-pull-request-limits-are-cutting-down-the-noise/
+- Steef-Jan Wiggers, InfoQ, 24/02/2026 (Ghostty, tldraw, Gentoo, NetBSD, Apache, Flux CD). https://infoq.com/news/2026/02/ai-floods-close-projects
+- Ghostty, AI_POLICY.md. https://raw.githubusercontent.com/ghostty-org/ghostty/main/AI_POLICY.md
+- Koren, Békés, Hinz, Lohmann, "Vibe Coding Kills Open Source", arXiv 2601.15494, 21/01/2026 (mô hình lý thuyết). https://arxiv.org/abs/2601.15494
+
 ## Chưa đọc kỹ, có thể dùng cho bài sau
 - The Pragmatic Engineer, "The Pulse: Forward deployed engineering heats up again". https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
 - CRV, "Forward deployed engineer". https://www.crv.com/content/forward-deployed-engineer
@@ -131,3 +144,4 @@ Danh sách nguồn đã đọc ngày 2026-12-23 khi viết bài đầu tiên. Th
 9. ~~Ngoài loạt FDE: viết code nhanh hơn, giao phần mềm có nhanh hơn không~~ (đã viết, slug viet-code-nhanh-hon-giao-phan-mem-co-nhanh-hon, ngày 30/12).
 10. ~~Ngoài loạt FDE: chất lượng code AI viết và nợ kỹ thuật~~ (đã viết, slug code-ai-viet-nhanh-no-ky-thuat-ai-tra, ngày 31/12).
 11. ~~Ngoài loạt FDE: phần mềm tính tiền theo gì khi agent làm việc~~ (đã viết, slug phan-mem-tinh-tien-theo-gi-khi-agent-lam-viec, ngày 01/01).
+12. ~~Ngoài loạt FDE: mã nguồn mở và maintainer thời AI~~ (đã viết, slug ma-nguon-mo-khi-viet-code-re-con-doc-code-dat, ngày 02/01).
