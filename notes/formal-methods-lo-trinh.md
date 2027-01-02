@@ -16,7 +16,7 @@ Trạng thái: `chưa viết` → `chờ duyệt` (đã có bản nháp) → `đ
 | 4 | Sáu ký hiệu logic đủ để đọc một spec | A | 2, 3 | đã đăng (30/12) |
 | 5 | Hệ thống là các trạng thái và bước chuyển | B | 4 | đã đăng (31/12) |
 | 6 | Tự viết một model checker 30 dòng | B | 5 | đã đăng (01/01) |
-| 7 | Hai việc cùng lúc: bug mà test hiếm khi thấy | B | 6 | chưa viết |
+| 7 | Hai việc cùng lúc: bug mà test hiếm khi thấy | B | 6 | đã đăng (02/01) |
 | 8 | TLA+ lần đầu: viết lại bài 7 bằng công cụ thật | B | 4, 7 | chưa viết |
 | 9 | "Không bao giờ xấu" và "rồi sẽ tốt": safety và liveness | B | 8 | chưa viết |
 | 10 | Khi không đếm hết được: chứng minh là gì | C | 6 | chưa viết |
